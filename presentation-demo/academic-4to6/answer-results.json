@@ -1,0 +1,102 @@
+{
+  "filter": "burnout_1 IN [4,5,6]",
+  "cq1_summary": {
+    "total_records": 1458,
+    "valid_ratings": 1456,
+    "missing_ratings": 2,
+    "ratings_4_6_group": 832,
+    "group_unmet_support": 143,
+    "group_support_unknown": 689
+  },
+  "cq1_distribution": [
+    {
+      "rating": "1",
+      "records": 101
+    },
+    {
+      "rating": "2",
+      "records": 273
+    },
+    {
+      "rating": "3",
+      "records": 250
+    },
+    {
+      "rating": "4",
+      "records": 396
+    },
+    {
+      "rating": "5",
+      "records": 295
+    },
+    {
+      "rating": "6",
+      "records": 141
+    },
+    {
+      "rating": "Missing",
+      "records": 2
+    }
+  ],
+  "cq2_answer": [
+    {
+      "service_category": "Mental health services provided by the Finnish Student Health Service (FSHS)",
+      "reported_use": 267,
+      "explicit_no": 0,
+      "unknown": 565,
+      "cohort": 832
+    },
+    {
+      "service_category": "Academic advising",
+      "reported_use": 158,
+      "explicit_no": 0,
+      "unknown": 674,
+      "cohort": 832
+    },
+    {
+      "service_category": "Other services, please specify",
+      "reported_use": 103,
+      "explicit_no": 0,
+      "unknown": 729,
+      "cohort": 832
+    },
+    {
+      "service_category": "Study psychologist services",
+      "reported_use": 78,
+      "explicit_no": 0,
+      "unknown": 754,
+      "cohort": 832
+    },
+    {
+      "service_category": "Digital support services (e.g., Sekasin Chat or Nyyti), please specify",
+      "reported_use": 49,
+      "explicit_no": 0,
+      "unknown": 783,
+      "cohort": 832
+    }
+  ],
+  "cq3_directory_matches": [
+    {
+      "service_id": "peer-tutoring",
+      "service": "Peer Tutoring",
+      "provider": "Peer Tutoring",
+      "eligibility": "Undergraduate students actively enrolled in courses. Confirm course coverage and booking details with the program.",
+      "eligibility_status": "stated",
+      "mapping_id": "m-peer-academic",
+      "mapping_basis": "service_purpose_alignment",
+      "explanation": "The source describes tutoring for undergraduate coursework. Eligibility must be checked separately.",
+      "source": "https://cos.northeastern.edu/college-of-science-life/advising-student-resources/"
+    },
+    {
+      "service_id": "writing-center",
+      "service": "Writing Center consultations",
+      "provider": "Writing Center",
+      "eligibility": "Students, staff, faculty, and alumni of the source institution.",
+      "eligibility_status": "stated",
+      "mapping_id": "m-writing-academic",
+      "mapping_basis": "project_interpretation",
+      "explanation": "Writing assistance may be relevant when academic difficulty involves writing. Broad academic difficulty alone does not imply this is the right service.",
+      "source": "https://cssh.northeastern.edu/writingcenter/"
+    }
+  ]
+}

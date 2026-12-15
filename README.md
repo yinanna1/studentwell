@@ -35,6 +35,14 @@ From `neo4j/`, run `python3 studentwell.py init`, `docker compose up -d`, `pytho
 
 Of 1,458 response records, 832 rated feeling overwhelmed by studies from 4 through 6. Within that group, 143 explicitly reported unmet support and 689 had missing answers for that item. CQ2 counts reported service use within the same group. One response can count toward multiple service categories.
 
+## Neo4j competency question answers
+
+- **CQ1, academic strain and unmet support** — [Summary query](presentation-demo/academic-4to6/CQ1-overview.cypher) and [rating distribution](presentation-demo/academic-4to6/CQ1-distribution.cypher).
+- **CQ2, reported support use** — [Service-use query for the same survey group](presentation-demo/academic-4to6/CQ2-answer.cypher).
+- **CQ3, academic-support directory matches** — [Directory query](presentation-demo/academic-4to6/CQ3-answer.cypher). The saved results show Peer Tutoring and a conditional Writing Center match, with the rationale, eligibility information, and source for each. This is CQ3 in the Neo4j query set. The final defense uses CQ3 for vocabulary and discusses service retrieval later.
+
+[Saved CQ1–CQ3 answers](presentation-demo/academic-4to6/answer-results.json) contain aggregate survey counts and public directory matches.
+
 ## Evaluation and sources
 
 The saved demo run passed 17 scripted cases. The semantic validation confirms that a mapping without its source fails validation and that the source-backed writing mapping is queryable. The prototype directory covers one institution.
