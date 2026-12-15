@@ -1,0 +1,1647 @@
+{
+  "tracks": [
+    {
+      "id": "studentwell-track:academic",
+      "name": "Academic experience and direction",
+      "definition": "Study burden, engagement, motivation, competence, career choice and identity.",
+      "alt_labels": [],
+      "search_keywords": [
+        "study stress",
+        "academic motivation"
+      ],
+      "version": "1.0",
+      "status": "draft_for_TA_review",
+      "basis": "Project-defined taxonomy informed by source codebook",
+      "iri": "https://example.org/studentwell#Track_academic"
+    },
+    {
+      "id": "studentwell-track:social",
+      "name": "Social connection",
+      "definition": "Belonging and loneliness; retain their distinct source constructs.",
+      "alt_labels": [],
+      "search_keywords": [
+        "belonging",
+        "loneliness"
+      ],
+      "version": "1.0",
+      "status": "draft_for_TA_review",
+      "basis": "Project-defined taxonomy informed by source codebook",
+      "iri": "https://example.org/studentwell#Track_social"
+    },
+    {
+      "id": "studentwell-track:learning",
+      "name": "Learning practices and environment",
+      "definition": "Study routines, self-regulation, autonomy, learning environment and study crafting.",
+      "alt_labels": [],
+      "search_keywords": [
+        "time management",
+        "study skills"
+      ],
+      "version": "1.0",
+      "status": "draft_for_TA_review",
+      "basis": "Project-defined taxonomy informed by source codebook",
+      "iri": "https://example.org/studentwell#Track_learning"
+    },
+    {
+      "id": "studentwell-track:emotional",
+      "name": "Emotional experience and coping",
+      "definition": "Emotional/cognitive experiences, positive affect, resilience and flexibility.",
+      "alt_labels": [],
+      "search_keywords": [
+        "coping",
+        "resilience"
+      ],
+      "version": "1.0",
+      "status": "draft_for_TA_review",
+      "basis": "Project-defined taxonomy informed by source codebook",
+      "iri": "https://example.org/studentwell#Track_emotional"
+    },
+    {
+      "id": "studentwell-track:financial",
+      "name": "Financial circumstances",
+      "definition": "Reported pandemic-related changes in finances and employment income.",
+      "alt_labels": [],
+      "search_keywords": [
+        "financial strain",
+        "income"
+      ],
+      "version": "1.0",
+      "status": "draft_for_TA_review",
+      "basis": "Project-defined taxonomy informed by source codebook",
+      "iri": "https://example.org/studentwell#Track_financial"
+    },
+    {
+      "id": "studentwell-track:support",
+      "name": "Support services and access",
+      "definition": "Reported service use, unmet support, non-use and perceived helpfulness.",
+      "alt_labels": [],
+      "search_keywords": [
+        "service use",
+        "support needs"
+      ],
+      "version": "1.0",
+      "status": "draft_for_TA_review",
+      "basis": "Project-defined taxonomy informed by source codebook",
+      "iri": "https://example.org/studentwell#Track_support"
+    },
+    {
+      "id": "studentwell-track:context",
+      "name": "Background and study context",
+      "definition": "Demographic, household and study-context variables; not wellbeing symptoms.",
+      "alt_labels": [],
+      "search_keywords": [
+        "background",
+        "study context"
+      ],
+      "version": "1.0",
+      "status": "draft_for_TA_review",
+      "basis": "Project-defined taxonomy informed by source codebook",
+      "iri": "https://example.org/studentwell#Track_context"
+    },
+    {
+      "id": "studentwell-track:metadata",
+      "name": "Survey administration",
+      "definition": "Response duration and source-provided timing indicators; not student needs.",
+      "alt_labels": [],
+      "search_keywords": [
+        "survey timing",
+        "data quality"
+      ],
+      "version": "1.0",
+      "status": "draft_for_TA_review",
+      "basis": "Project-defined taxonomy informed by source codebook",
+      "iri": "https://example.org/studentwell#Track_metadata"
+    }
+  ],
+  "terms": [
+    {
+      "id": "studentwell-term:burnout",
+      "iri": "https://example.org/studentwell#BurnoutAndWorkaholism",
+      "name": "School burnout and workaholism",
+      "definition": "Source codebook group: School burnout and workaholism. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:academic",
+      "source_construct": "burnout",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:into",
+      "iri": "https://example.org/studentwell#Construct_into",
+      "name": "Schoolwork engagement",
+      "definition": "Source codebook group: Schoolwork engagement. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:academic",
+      "source_construct": "into",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.eci",
+      "iri": "https://example.org/studentwell#Construct_as_eci",
+      "name": "Emotional and cognitive impairment",
+      "definition": "Source codebook group: Emotional and cognitive impairment. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:emotional",
+      "source_construct": "as.eci",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.cq",
+      "iri": "https://example.org/studentwell#Construct_as_cq",
+      "name": "Current challenges",
+      "definition": "Source codebook group: Current challenges. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:learning",
+      "source_construct": "as.cq",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.dl",
+      "iri": "https://example.org/studentwell#Construct_as_dl",
+      "name": "Digital teaching and learning",
+      "definition": "Source codebook group: Digital teaching and learning. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:learning",
+      "source_construct": "as.dl",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.pa",
+      "iri": "https://example.org/studentwell#Construct_as_pa",
+      "name": "Positive affect",
+      "definition": "Source codebook group: Positive affect. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:emotional",
+      "source_construct": "as.pa",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.lm",
+      "iri": "https://example.org/studentwell#Construct_as_lm",
+      "name": "Learning motivation",
+      "definition": "Source codebook group: Learning motivation. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:academic",
+      "source_construct": "as.lm",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.comp",
+      "iri": "https://example.org/studentwell#Construct_as_comp",
+      "name": "Competence",
+      "definition": "Source codebook group: Competence. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:academic",
+      "source_construct": "as.comp",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.auto",
+      "iri": "https://example.org/studentwell#Construct_as_auto",
+      "name": "Autonomy",
+      "definition": "Source codebook group: Autonomy. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:learning",
+      "source_construct": "as.auto",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.sr",
+      "iri": "https://example.org/studentwell#SocialRelatedness",
+      "name": "Social relatedness",
+      "definition": "Source codebook group: Social relatedness. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:social",
+      "source_construct": "as.sr",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.lone",
+      "iri": "https://example.org/studentwell#Loneliness",
+      "name": "Loneliness",
+      "definition": "Source codebook group: Loneliness. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:social",
+      "source_construct": "as.lone",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.time",
+      "iri": "https://example.org/studentwell#Construct_as_time",
+      "name": "Time management",
+      "definition": "Source codebook group: Time management. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:learning",
+      "source_construct": "as.time",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.meta",
+      "iri": "https://example.org/studentwell#Construct_as_meta",
+      "name": "Metacognition",
+      "definition": "Source codebook group: Metacognition. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:learning",
+      "source_construct": "as.meta",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.procras",
+      "iri": "https://example.org/studentwell#Construct_as_procras",
+      "name": "Procrastination",
+      "definition": "Source codebook group: Procrastination. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:learning",
+      "source_construct": "as.procras",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.pers",
+      "iri": "https://example.org/studentwell#Construct_as_pers",
+      "name": "Persistence",
+      "definition": "Source codebook group: Persistence. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:learning",
+      "source_construct": "as.pers",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.cocc",
+      "iri": "https://example.org/studentwell#Construct_as_cocc",
+      "name": "Turnover intent",
+      "definition": "Source codebook group: Turnover intent. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:academic",
+      "source_construct": "as.cocc",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.ident",
+      "iri": "https://example.org/studentwell#Construct_as_ident",
+      "name": "Idendity development",
+      "definition": "Source codebook group: Idendity development. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:academic",
+      "source_construct": "as.ident",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:as.financ",
+      "iri": "https://example.org/studentwell#Construct_as_financ",
+      "name": "Financial situation",
+      "definition": "Source codebook group: Financial situation. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:financial",
+      "source_construct": "as.financ",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:crafting",
+      "iri": "https://example.org/studentwell#Construct_crafting",
+      "name": "Study crafting",
+      "definition": "Source codebook group: Study crafting. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:learning",
+      "source_construct": "crafting",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:resil",
+      "iri": "https://example.org/studentwell#Construct_resil",
+      "name": "Resilience",
+      "definition": "Source codebook group: Resilience. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:emotional",
+      "source_construct": "resil",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:flex",
+      "iri": "https://example.org/studentwell#Construct_flex",
+      "name": "Flexibility",
+      "definition": "Source codebook group: Flexibility. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:emotional",
+      "source_construct": "flex",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:palvelu",
+      "iri": "https://example.org/studentwell#SupportUseAndNeeds",
+      "name": "Service",
+      "definition": "Source codebook group: Service. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:support",
+      "source_construct": "palvelu",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:palveluhyo",
+      "iri": "https://example.org/studentwell#PerceivedHelpfulness",
+      "name": "Usefulness of the service",
+      "definition": "Source codebook group: Usefulness of the service. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:support",
+      "source_construct": "palveluhyo",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:background",
+      "iri": "https://example.org/studentwell#Construct_background",
+      "name": "Background variables",
+      "definition": "Source codebook group: Background variables. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:context",
+      "source_construct": "background",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:administration",
+      "iri": "https://example.org/studentwell#Construct_administration",
+      "name": "Survey administration variables",
+      "definition": "Source codebook group: Survey administration variables. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:metadata",
+      "source_construct": "administration",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:purku",
+      "iri": "https://example.org/studentwell#Construct_purku",
+      "name": "Lifting COVID-19 restrictions",
+      "definition": "Source codebook group: Lifting COVID-19 restrictions. Used for survey-question indexing, without asserting a validated total score.",
+      "broader_id": "studentwell-track:context",
+      "source_construct": "purku",
+      "kind": "source_construct"
+    },
+    {
+      "id": "studentwell-term:reported-use",
+      "iri": "https://example.org/studentwell#ReportedServiceUse",
+      "name": "Reported service use",
+      "definition": "Explicit report of using a named survey service category. Blank values remain unknown.",
+      "broader_id": "studentwell-term:palvelu",
+      "source_construct": "palvelu",
+      "kind": "project_distinction"
+    },
+    {
+      "id": "studentwell-term:unmet-support",
+      "iri": "https://example.org/studentwell#UnmetSupport",
+      "name": "Unmet support",
+      "definition": "Explicit selection of the statement that needed support was not received.",
+      "broader_id": "studentwell-term:palvelu",
+      "source_construct": "palvelu",
+      "kind": "project_distinction"
+    },
+    {
+      "id": "studentwell-term:non-use",
+      "iri": "https://example.org/studentwell#ReportedNonUse",
+      "name": "Reported non-use of services",
+      "definition": "Explicit selection of the statement that no services were used. Distinct from a blank service-use answer.",
+      "broader_id": "studentwell-term:palvelu",
+      "source_construct": "palvelu",
+      "kind": "project_distinction"
+    }
+  ],
+  "mappings": [
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_1",
+      "field": "burnout_1",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_1",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_2",
+      "field": "burnout_2",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_2",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_3",
+      "field": "burnout_3",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_3",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_4",
+      "field": "burnout_4",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_4",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_5",
+      "field": "burnout_5",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_5",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_6",
+      "field": "burnout_6",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_6",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_7",
+      "field": "burnout_7",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_7",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_8",
+      "field": "burnout_8",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_8",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_9",
+      "field": "burnout_9",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_9",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_10",
+      "field": "burnout_10",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_10",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_11",
+      "field": "burnout_11",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_11",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_12",
+      "field": "burnout_12",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_12",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:burnout_13",
+      "field": "burnout_13",
+      "variable_iri": "https://example.org/studentwell#Variable_burnout_13",
+      "term_id": "studentwell-term:burnout",
+      "source_term_id": "studentwell-term:burnout",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_1",
+      "field": "into_1",
+      "variable_iri": "https://example.org/studentwell#Variable_into_1",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_2",
+      "field": "into_2",
+      "variable_iri": "https://example.org/studentwell#Variable_into_2",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_3",
+      "field": "into_3",
+      "variable_iri": "https://example.org/studentwell#Variable_into_3",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_4",
+      "field": "into_4",
+      "variable_iri": "https://example.org/studentwell#Variable_into_4",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_5",
+      "field": "into_5",
+      "variable_iri": "https://example.org/studentwell#Variable_into_5",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_6",
+      "field": "into_6",
+      "variable_iri": "https://example.org/studentwell#Variable_into_6",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_7",
+      "field": "into_7",
+      "variable_iri": "https://example.org/studentwell#Variable_into_7",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_8",
+      "field": "into_8",
+      "variable_iri": "https://example.org/studentwell#Variable_into_8",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:into_9",
+      "field": "into_9",
+      "variable_iri": "https://example.org/studentwell#Variable_into_9",
+      "term_id": "studentwell-term:into",
+      "source_term_id": "studentwell-term:into",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eci_1",
+      "field": "as.eci_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eci_1",
+      "term_id": "studentwell-term:as.eci",
+      "source_term_id": "studentwell-term:as.eci",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eci_2",
+      "field": "as.eci_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eci_2",
+      "term_id": "studentwell-term:as.eci",
+      "source_term_id": "studentwell-term:as.eci",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eci_3",
+      "field": "as.eci_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eci_3",
+      "term_id": "studentwell-term:as.eci",
+      "source_term_id": "studentwell-term:as.eci",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eci_4",
+      "field": "as.eci_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eci_4",
+      "term_id": "studentwell-term:as.eci",
+      "source_term_id": "studentwell-term:as.eci",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eci_5",
+      "field": "as.eci_5",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eci_5",
+      "term_id": "studentwell-term:as.eci",
+      "source_term_id": "studentwell-term:as.eci",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eci_6",
+      "field": "as.eci_6",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eci_6",
+      "term_id": "studentwell-term:as.eci",
+      "source_term_id": "studentwell-term:as.eci",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eci_7",
+      "field": "as.eci_7",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eci_7",
+      "term_id": "studentwell-term:as.eci",
+      "source_term_id": "studentwell-term:as.eci",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eci_8",
+      "field": "as.eci_8",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eci_8",
+      "term_id": "studentwell-term:as.eci",
+      "source_term_id": "studentwell-term:as.eci",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.cq_1",
+      "field": "as.cq_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_cq_1",
+      "term_id": "studentwell-term:as.cq",
+      "source_term_id": "studentwell-term:as.cq",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.cq_2",
+      "field": "as.cq_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_cq_2",
+      "term_id": "studentwell-term:as.cq",
+      "source_term_id": "studentwell-term:as.cq",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.cq_3",
+      "field": "as.cq_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_cq_3",
+      "term_id": "studentwell-term:as.cq",
+      "source_term_id": "studentwell-term:as.cq",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.cq_4",
+      "field": "as.cq_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_cq_4",
+      "term_id": "studentwell-term:as.cq",
+      "source_term_id": "studentwell-term:as.cq",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.cq_5",
+      "field": "as.cq_5",
+      "variable_iri": "https://example.org/studentwell#Variable_as_cq_5",
+      "term_id": "studentwell-term:as.cq",
+      "source_term_id": "studentwell-term:as.cq",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.dl_1",
+      "field": "as.dl_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_dl_1",
+      "term_id": "studentwell-term:as.dl",
+      "source_term_id": "studentwell-term:as.dl",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.dl_2",
+      "field": "as.dl_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_dl_2",
+      "term_id": "studentwell-term:as.dl",
+      "source_term_id": "studentwell-term:as.dl",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.dl_3",
+      "field": "as.dl_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_dl_3",
+      "term_id": "studentwell-term:as.dl",
+      "source_term_id": "studentwell-term:as.dl",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.dl_4",
+      "field": "as.dl_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_dl_4",
+      "term_id": "studentwell-term:as.dl",
+      "source_term_id": "studentwell-term:as.dl",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.pa_1",
+      "field": "as.pa_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_pa_1",
+      "term_id": "studentwell-term:as.pa",
+      "source_term_id": "studentwell-term:as.pa",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.pa_2",
+      "field": "as.pa_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_pa_2",
+      "term_id": "studentwell-term:as.pa",
+      "source_term_id": "studentwell-term:as.pa",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.pa_3",
+      "field": "as.pa_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_pa_3",
+      "term_id": "studentwell-term:as.pa",
+      "source_term_id": "studentwell-term:as.pa",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.pa_4",
+      "field": "as.pa_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_pa_4",
+      "term_id": "studentwell-term:as.pa",
+      "source_term_id": "studentwell-term:as.pa",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lm_1",
+      "field": "as.lm_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lm_1",
+      "term_id": "studentwell-term:as.lm",
+      "source_term_id": "studentwell-term:as.lm",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lm_2",
+      "field": "as.lm_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lm_2",
+      "term_id": "studentwell-term:as.lm",
+      "source_term_id": "studentwell-term:as.lm",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lm_3",
+      "field": "as.lm_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lm_3",
+      "term_id": "studentwell-term:as.lm",
+      "source_term_id": "studentwell-term:as.lm",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.comp_1",
+      "field": "as.comp_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_comp_1",
+      "term_id": "studentwell-term:as.comp",
+      "source_term_id": "studentwell-term:as.comp",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.comp_2",
+      "field": "as.comp_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_comp_2",
+      "term_id": "studentwell-term:as.comp",
+      "source_term_id": "studentwell-term:as.comp",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.comp_3",
+      "field": "as.comp_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_comp_3",
+      "term_id": "studentwell-term:as.comp",
+      "source_term_id": "studentwell-term:as.comp",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.auto_1",
+      "field": "as.auto_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_auto_1",
+      "term_id": "studentwell-term:as.auto",
+      "source_term_id": "studentwell-term:as.auto",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.auto_2",
+      "field": "as.auto_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_auto_2",
+      "term_id": "studentwell-term:as.auto",
+      "source_term_id": "studentwell-term:as.auto",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.sr_1",
+      "field": "as.sr_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_sr_1",
+      "term_id": "studentwell-term:as.sr",
+      "source_term_id": "studentwell-term:as.sr",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.sr_2",
+      "field": "as.sr_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_sr_2",
+      "term_id": "studentwell-term:as.sr",
+      "source_term_id": "studentwell-term:as.sr",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.sr_3",
+      "field": "as.sr_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_sr_3",
+      "term_id": "studentwell-term:as.sr",
+      "source_term_id": "studentwell-term:as.sr",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.sr_4",
+      "field": "as.sr_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_sr_4",
+      "term_id": "studentwell-term:as.sr",
+      "source_term_id": "studentwell-term:as.sr",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.sr_5",
+      "field": "as.sr_5",
+      "variable_iri": "https://example.org/studentwell#Variable_as_sr_5",
+      "term_id": "studentwell-term:as.sr",
+      "source_term_id": "studentwell-term:as.sr",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.sr_6",
+      "field": "as.sr_6",
+      "variable_iri": "https://example.org/studentwell#Variable_as_sr_6",
+      "term_id": "studentwell-term:as.sr",
+      "source_term_id": "studentwell-term:as.sr",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.sr_7",
+      "field": "as.sr_7",
+      "variable_iri": "https://example.org/studentwell#Variable_as_sr_7",
+      "term_id": "studentwell-term:as.sr",
+      "source_term_id": "studentwell-term:as.sr",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_1",
+      "field": "as.lone_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_1",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_2",
+      "field": "as.lone_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_2",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_3",
+      "field": "as.lone_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_3",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_4",
+      "field": "as.lone_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_4",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_5",
+      "field": "as.lone_5",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_5",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_6",
+      "field": "as.lone_6",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_6",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_7",
+      "field": "as.lone_7",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_7",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_8",
+      "field": "as.lone_8",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_8",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_9",
+      "field": "as.lone_9",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_9",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_10",
+      "field": "as.lone_10",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_10",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_11",
+      "field": "as.lone_11",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_11",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lone_12",
+      "field": "as.lone_12",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lone_12",
+      "term_id": "studentwell-term:as.lone",
+      "source_term_id": "studentwell-term:as.lone",
+      "track_id": "studentwell-track:social"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.time_1",
+      "field": "as.time_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_time_1",
+      "term_id": "studentwell-term:as.time",
+      "source_term_id": "studentwell-term:as.time",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.time_2",
+      "field": "as.time_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_time_2",
+      "term_id": "studentwell-term:as.time",
+      "source_term_id": "studentwell-term:as.time",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.time_3",
+      "field": "as.time_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_time_3",
+      "term_id": "studentwell-term:as.time",
+      "source_term_id": "studentwell-term:as.time",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.time_4",
+      "field": "as.time_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_time_4",
+      "term_id": "studentwell-term:as.time",
+      "source_term_id": "studentwell-term:as.time",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.time_5",
+      "field": "as.time_5",
+      "variable_iri": "https://example.org/studentwell#Variable_as_time_5",
+      "term_id": "studentwell-term:as.time",
+      "source_term_id": "studentwell-term:as.time",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.meta_1",
+      "field": "as.meta_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_meta_1",
+      "term_id": "studentwell-term:as.meta",
+      "source_term_id": "studentwell-term:as.meta",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.meta_2",
+      "field": "as.meta_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_meta_2",
+      "term_id": "studentwell-term:as.meta",
+      "source_term_id": "studentwell-term:as.meta",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.meta_3",
+      "field": "as.meta_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_meta_3",
+      "term_id": "studentwell-term:as.meta",
+      "source_term_id": "studentwell-term:as.meta",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.meta_4",
+      "field": "as.meta_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_meta_4",
+      "term_id": "studentwell-term:as.meta",
+      "source_term_id": "studentwell-term:as.meta",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.procras_1",
+      "field": "as.procras_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_procras_1",
+      "term_id": "studentwell-term:as.procras",
+      "source_term_id": "studentwell-term:as.procras",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.procras_2",
+      "field": "as.procras_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_procras_2",
+      "term_id": "studentwell-term:as.procras",
+      "source_term_id": "studentwell-term:as.procras",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.procras_3",
+      "field": "as.procras_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_procras_3",
+      "term_id": "studentwell-term:as.procras",
+      "source_term_id": "studentwell-term:as.procras",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.pers1",
+      "field": "as.pers1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_pers1",
+      "term_id": "studentwell-term:as.pers",
+      "source_term_id": "studentwell-term:as.pers",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.pers2",
+      "field": "as.pers2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_pers2",
+      "term_id": "studentwell-term:as.pers",
+      "source_term_id": "studentwell-term:as.pers",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.pers3",
+      "field": "as.pers3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_pers3",
+      "term_id": "studentwell-term:as.pers",
+      "source_term_id": "studentwell-term:as.pers",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.cocc_1",
+      "field": "as.cocc_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_cocc_1",
+      "term_id": "studentwell-term:as.cocc",
+      "source_term_id": "studentwell-term:as.cocc",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.cocc_2",
+      "field": "as.cocc_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_cocc_2",
+      "term_id": "studentwell-term:as.cocc",
+      "source_term_id": "studentwell-term:as.cocc",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.cocc_3",
+      "field": "as.cocc_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_cocc_3",
+      "term_id": "studentwell-term:as.cocc",
+      "source_term_id": "studentwell-term:as.cocc",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_1",
+      "field": "as.ident_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_1",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_2",
+      "field": "as.ident_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_2",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_3",
+      "field": "as.ident_3",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_3",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_4",
+      "field": "as.ident_4",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_4",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_5",
+      "field": "as.ident_5",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_5",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_6",
+      "field": "as.ident_6",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_6",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_7",
+      "field": "as.ident_7",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_7",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_8",
+      "field": "as.ident_8",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_8",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_9",
+      "field": "as.ident_9",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_9",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_10",
+      "field": "as.ident_10",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_10",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_11",
+      "field": "as.ident_11",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_11",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.ident_12",
+      "field": "as.ident_12",
+      "variable_iri": "https://example.org/studentwell#Variable_as_ident_12",
+      "term_id": "studentwell-term:as.ident",
+      "source_term_id": "studentwell-term:as.ident",
+      "track_id": "studentwell-track:academic"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.financ_1",
+      "field": "as.financ_1",
+      "variable_iri": "https://example.org/studentwell#Variable_as_financ_1",
+      "term_id": "studentwell-term:as.financ",
+      "source_term_id": "studentwell-term:as.financ",
+      "track_id": "studentwell-track:financial"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.financ_2",
+      "field": "as.financ_2",
+      "variable_iri": "https://example.org/studentwell#Variable_as_financ_2",
+      "term_id": "studentwell-term:as.financ",
+      "source_term_id": "studentwell-term:as.financ",
+      "track_id": "studentwell-track:financial"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_1",
+      "field": "crafting_1",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_1",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_2",
+      "field": "crafting_2",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_2",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_3",
+      "field": "crafting_3",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_3",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_4",
+      "field": "crafting_4",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_4",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_5",
+      "field": "crafting_5",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_5",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_6",
+      "field": "crafting_6",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_6",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_7",
+      "field": "crafting_7",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_7",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_8",
+      "field": "crafting_8",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_8",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_9",
+      "field": "crafting_9",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_9",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_10",
+      "field": "crafting_10",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_10",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_11",
+      "field": "crafting_11",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_11",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_12",
+      "field": "crafting_12",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_12",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_13",
+      "field": "crafting_13",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_13",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_14",
+      "field": "crafting_14",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_14",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:crafting_15",
+      "field": "crafting_15",
+      "variable_iri": "https://example.org/studentwell#Variable_crafting_15",
+      "term_id": "studentwell-term:crafting",
+      "source_term_id": "studentwell-term:crafting",
+      "track_id": "studentwell-track:learning"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:resil_1",
+      "field": "resil_1",
+      "variable_iri": "https://example.org/studentwell#Variable_resil_1",
+      "term_id": "studentwell-term:resil",
+      "source_term_id": "studentwell-term:resil",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:resil_2",
+      "field": "resil_2",
+      "variable_iri": "https://example.org/studentwell#Variable_resil_2",
+      "term_id": "studentwell-term:resil",
+      "source_term_id": "studentwell-term:resil",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:resil_3",
+      "field": "resil_3",
+      "variable_iri": "https://example.org/studentwell#Variable_resil_3",
+      "term_id": "studentwell-term:resil",
+      "source_term_id": "studentwell-term:resil",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:resil_4",
+      "field": "resil_4",
+      "variable_iri": "https://example.org/studentwell#Variable_resil_4",
+      "term_id": "studentwell-term:resil",
+      "source_term_id": "studentwell-term:resil",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:flex_1",
+      "field": "flex_1",
+      "variable_iri": "https://example.org/studentwell#Variable_flex_1",
+      "term_id": "studentwell-term:flex",
+      "source_term_id": "studentwell-term:flex",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:flex_2",
+      "field": "flex_2",
+      "variable_iri": "https://example.org/studentwell#Variable_flex_2",
+      "term_id": "studentwell-term:flex",
+      "source_term_id": "studentwell-term:flex",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:flex_3",
+      "field": "flex_3",
+      "variable_iri": "https://example.org/studentwell#Variable_flex_3",
+      "term_id": "studentwell-term:flex",
+      "source_term_id": "studentwell-term:flex",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:flex_4",
+      "field": "flex_4",
+      "variable_iri": "https://example.org/studentwell#Variable_flex_4",
+      "term_id": "studentwell-term:flex",
+      "source_term_id": "studentwell-term:flex",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:flex_5",
+      "field": "flex_5",
+      "variable_iri": "https://example.org/studentwell#Variable_flex_5",
+      "term_id": "studentwell-term:flex",
+      "source_term_id": "studentwell-term:flex",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:flex_6",
+      "field": "flex_6",
+      "variable_iri": "https://example.org/studentwell#Variable_flex_6",
+      "term_id": "studentwell-term:flex",
+      "source_term_id": "studentwell-term:flex",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:flex_7",
+      "field": "flex_7",
+      "variable_iri": "https://example.org/studentwell#Variable_flex_7",
+      "term_id": "studentwell-term:flex",
+      "source_term_id": "studentwell-term:flex",
+      "track_id": "studentwell-track:emotional"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palvelu_1",
+      "field": "palvelu_1",
+      "variable_iri": "https://example.org/studentwell#Variable_palvelu_1",
+      "term_id": "studentwell-term:reported-use",
+      "source_term_id": "studentwell-term:palvelu",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palvelu_2",
+      "field": "palvelu_2",
+      "variable_iri": "https://example.org/studentwell#Variable_palvelu_2",
+      "term_id": "studentwell-term:reported-use",
+      "source_term_id": "studentwell-term:palvelu",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palvelu_3",
+      "field": "palvelu_3",
+      "variable_iri": "https://example.org/studentwell#Variable_palvelu_3",
+      "term_id": "studentwell-term:reported-use",
+      "source_term_id": "studentwell-term:palvelu",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palvelu_4",
+      "field": "palvelu_4",
+      "variable_iri": "https://example.org/studentwell#Variable_palvelu_4",
+      "term_id": "studentwell-term:reported-use",
+      "source_term_id": "studentwell-term:palvelu",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palvelu_5",
+      "field": "palvelu_5",
+      "variable_iri": "https://example.org/studentwell#Variable_palvelu_5",
+      "term_id": "studentwell-term:reported-use",
+      "source_term_id": "studentwell-term:palvelu",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palvelu_6",
+      "field": "palvelu_6",
+      "variable_iri": "https://example.org/studentwell#Variable_palvelu_6",
+      "term_id": "studentwell-term:unmet-support",
+      "source_term_id": "studentwell-term:palvelu",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palvelu_7",
+      "field": "palvelu_7",
+      "variable_iri": "https://example.org/studentwell#Variable_palvelu_7",
+      "term_id": "studentwell-term:non-use",
+      "source_term_id": "studentwell-term:palvelu",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palveluhyo_1",
+      "field": "palveluhyo_1",
+      "variable_iri": "https://example.org/studentwell#Variable_palveluhyo_1",
+      "term_id": "studentwell-term:palveluhyo",
+      "source_term_id": "studentwell-term:palveluhyo",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palveluhyo_2",
+      "field": "palveluhyo_2",
+      "variable_iri": "https://example.org/studentwell#Variable_palveluhyo_2",
+      "term_id": "studentwell-term:palveluhyo",
+      "source_term_id": "studentwell-term:palveluhyo",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palveluhyo_3",
+      "field": "palveluhyo_3",
+      "variable_iri": "https://example.org/studentwell#Variable_palveluhyo_3",
+      "term_id": "studentwell-term:palveluhyo",
+      "source_term_id": "studentwell-term:palveluhyo",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palveluhyo_4",
+      "field": "palveluhyo_4",
+      "variable_iri": "https://example.org/studentwell#Variable_palveluhyo_4",
+      "term_id": "studentwell-term:palveluhyo",
+      "source_term_id": "studentwell-term:palveluhyo",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:palveluhyo_5",
+      "field": "palveluhyo_5",
+      "variable_iri": "https://example.org/studentwell#Variable_palveluhyo_5",
+      "term_id": "studentwell-term:palveluhyo",
+      "source_term_id": "studentwell-term:palveluhyo",
+      "track_id": "studentwell-track:support"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:Duration_in_seconds",
+      "field": "Duration_in_seconds",
+      "variable_iri": "https://example.org/studentwell#Variable_Duration_in_seconds",
+      "term_id": "studentwell-term:administration",
+      "source_term_id": "studentwell-term:administration",
+      "track_id": "studentwell-track:metadata"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:Duration_reliability",
+      "field": "Duration_reliability",
+      "variable_iri": "https://example.org/studentwell#Variable_Duration_reliability",
+      "term_id": "studentwell-term:administration",
+      "source_term_id": "studentwell-term:administration",
+      "track_id": "studentwell-track:metadata"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:seconds_per_item",
+      "field": "seconds_per_item",
+      "variable_iri": "https://example.org/studentwell#Variable_seconds_per_item",
+      "term_id": "studentwell-term:administration",
+      "source_term_id": "studentwell-term:administration",
+      "track_id": "studentwell-track:metadata"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.gender",
+      "field": "as.gender",
+      "variable_iri": "https://example.org/studentwell#Variable_as_gender",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.age",
+      "field": "as.age",
+      "variable_iri": "https://example.org/studentwell#Variable_as_age",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.living",
+      "field": "as.living",
+      "variable_iri": "https://example.org/studentwell#Variable_as_living",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.moving",
+      "field": "as.moving",
+      "variable_iri": "https://example.org/studentwell#Variable_as_moving",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.field",
+      "field": "as.field",
+      "variable_iri": "https://example.org/studentwell#Variable_as_field",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.start",
+      "field": "as.start",
+      "variable_iri": "https://example.org/studentwell#Variable_as_start",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.lahi",
+      "field": "as.lahi",
+      "variable_iri": "https://example.org/studentwell#Variable_as_lahi",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.eta",
+      "field": "as.eta",
+      "variable_iri": "https://example.org/studentwell#Variable_as_eta",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.success",
+      "field": "as.success",
+      "variable_iri": "https://example.org/studentwell#Variable_as_success",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.grades.import",
+      "field": "as.grades.import",
+      "variable_iri": "https://example.org/studentwell#Variable_as_grades_import",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.opiskyky",
+      "field": "as.opiskyky",
+      "variable_iri": "https://example.org/studentwell#Variable_as_opiskyky",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.kela",
+      "field": "as.kela",
+      "variable_iri": "https://example.org/studentwell#Variable_as_kela",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.employ.curr",
+      "field": "as.employ.curr",
+      "variable_iri": "https://example.org/studentwell#Variable_as_employ_curr",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:as.care",
+      "field": "as.care",
+      "variable_iri": "https://example.org/studentwell#Variable_as_care",
+      "term_id": "studentwell-term:background",
+      "source_term_id": "studentwell-term:background",
+      "track_id": "studentwell-track:context"
+    },
+    {
+      "variable_id": "helsinki-2022-spring:variable:purku",
+      "field": "purku",
+      "variable_iri": "https://example.org/studentwell#Variable_purku",
+      "term_id": "studentwell-term:purku",
+      "source_term_id": "studentwell-term:purku",
+      "track_id": "studentwell-track:context"
+    }
+  ],
+  "source_doi": "10.5281/zenodo.19492338",
+  "note": "Keyword hints are not alternative labels or synonyms. Project indexing vocabulary, not a clinical standard."
+}

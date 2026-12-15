@@ -1,0 +1,12 @@
+{
+  "shacl_conforms": true,
+  "missing_source_rejected": true,
+  "source_backed_type_inferred": true,
+  "sparql_rows": [
+    {
+      "mapping": "https://example.org/studentwell#WritingSupportMapping",
+      "service": "Writing support",
+      "source": "https://cssh.northeastern.edu/writingcenter/"
+    }
+  ]
+}

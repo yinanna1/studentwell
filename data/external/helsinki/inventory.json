@@ -1,0 +1,38 @@
+[
+  {
+    "file": "2020_1_spring.csv",
+    "response_rows": 1935,
+    "columns": 95,
+    "sha256": "36de9c0284ecdc5620b3ca2de1c4ced259cb0b3af58016289e8fcc594e403746"
+  },
+  {
+    "file": "2020_2_autumn.csv",
+    "response_rows": 1603,
+    "columns": 117,
+    "sha256": "23c585b5d31ce4f06f99191382080faae68ba6ee5407ca3385563ea905df2d60"
+  },
+  {
+    "file": "2021_3_spring.csv",
+    "response_rows": 1742,
+    "columns": 103,
+    "sha256": "5cb93ea0de392a8fdbfe4fbd97977c74fbdc2a81923d491d8a230e4df56ad9d7"
+  },
+  {
+    "file": "2021_4_autumn.csv",
+    "response_rows": 798,
+    "columns": 131,
+    "sha256": "17984a71e34be6045e3b9b3f4cfb27bf8207ba54036d1da70b5216c669ddf05c"
+  },
+  {
+    "file": "2022_5_spring.csv",
+    "response_rows": 1458,
+    "columns": 158,
+    "sha256": "955121d3efa9d9ba34bdf46dad7b5caa2f4344624513631a509c6bff45f4b940"
+  },
+  {
+    "file": "2022_6_autumn.csv",
+    "response_rows": 306,
+    "columns": 152,
+    "sha256": "192a2cbe340536287f50c47fec37c847a4c2b4f842bc76620a5ccba56bc5ab86"
+  }
+]

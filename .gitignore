@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+/build/
+/output/
+*.gguf
+*.zip
+/puppygraph/schema.json
+/puppygraph/seed.sql
+/neo4j/results/
+/data/external/helsinki/*.csv
+/data/external/helsinki/*.xlsx

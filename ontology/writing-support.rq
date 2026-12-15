@@ -1,0 +1,11 @@
+PREFIX sw: <https://example.org/studentwell#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?mapping ?service ?source WHERE {
+  ?mapping a sw:SourceBackedMapping ;
+           sw:mapsConcern sw:WritingDifficulty ;
+           sw:mapsService ?option ;
+           sw:supportedBy ?document .
+  ?option rdfs:label ?service .
+  ?document sw:sourceURL ?source .
+}

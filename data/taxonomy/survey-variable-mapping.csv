@@ -1,0 +1,474 @@
+id,field,name,source_construct,track_id,codebook_row,codebook_sheet,response_options,mapping_basis,review_status
+helsinki-2022-spring:variable:burnout_1,burnout_1,1. I feel overwhelmed by my studies. E,burnout,studentwell-track:academic,22,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_2,burnout_2,2. I feel a lack of motivation in my studies and often think of giving up. C,burnout,studentwell-track:academic,23,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_3,burnout_3,3. I often have feelings of inadequacy in my studies. I,burnout,studentwell-track:academic,24,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_4,burnout_4,4. I often sleep badly because of matters related to my studies. E,burnout,studentwell-track:academic,25,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_5,burnout_5,5. I feel that I am losing interest in my studies. C,burnout,studentwell-track:academic,26,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_6,burnout_6,6. I’m continually wondering whether my studies have any meaning. C,burnout,studentwell-track:academic,27,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_7,burnout_7,7. I feel I have less and less to give at my studies. I,burnout,studentwell-track:academic,28,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_8,burnout_8,8. I brood over matters related to my studies a lot during my free time. E,burnout,studentwell-track:academic,29,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_9,burnout_9,9. I used to have higher expectations of my studies than I do now. I,burnout,studentwell-track:academic,30,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_10,burnout_10,10. The pressure of my studies causes me problems in my close relationships with others. E,burnout,studentwell-track:academic,31,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_11,burnout_11,11. I'm always in a hurry and I do many things at the same time.,burnout,studentwell-track:academic,32,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_12,burnout_12,12. I feel guilty if I'm not working with something,burnout,studentwell-track:academic,33,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:burnout_13,burnout_13,13. I often study even when all my study mates are done.,burnout,studentwell-track:academic,34,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_1,into_1,"1. When I’m studying, I feel that I’m bursting with energy.",into,studentwell-track:academic,36,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_2,into_2,2. I find my studies full of meaning and purpose.,into,studentwell-track:academic,37,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_3,into_3,3. Time flies when I am studying,into,studentwell-track:academic,38,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_4,into_4,4. I feel strong and vigorous when I’m studying,into,studentwell-track:academic,39,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_5,into_5,5. I am enthusiastic about my studies,into,studentwell-track:academic,40,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_6,into_6,"6. When I am studying, I forget everything else around me.",into,studentwell-track:academic,41,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_7,into_7,7. My study inspires me.,into,studentwell-track:academic,42,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_8,into_8,"8. When I get up in the morning, I feel like studying",into,studentwell-track:academic,43,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:into_9,into_9,9. I get carried away when I am studying,into,studentwell-track:academic,44,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eci_1,as.eci_1,1. I find it difficult to maintain my concentration for a long time.,as.eci,studentwell-track:emotional,46,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eci_2,as.eci_2,2. I have to make an effort to think clearly.,as.eci,studentwell-track:emotional,47,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eci_3,as.eci_3,3. I am forgetful and absent-minded.,as.eci,studentwell-track:emotional,48,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eci_4,as.eci_4,4. I find it difficult to concentrate.,as.eci,studentwell-track:emotional,49,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eci_5,as.eci_5,5. I make mistakes because my mind is elsewhere.,as.eci,studentwell-track:emotional,50,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eci_6,as.eci_6,6. I feel unable to control my emotions.,as.eci,studentwell-track:emotional,51,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eci_7,as.eci_7,7. I become irritated when things do not go the way I want.,as.eci,studentwell-track:emotional,52,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eci_8,as.eci_8,8. I feel upset or sad without knowing why.,as.eci,studentwell-track:emotional,53,Spring 2022,"1. Completely disagree, 6. Completely agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.cq_1,as.cq_1,1. to plan my day,as.cq,studentwell-track:learning,55,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.cq_2,as.cq_2,2. that I need to handle so much else.,as.cq,studentwell-track:learning,56,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.cq_3,as.cq_3,"3. that I have technical limitations (e.g., slow internet, lack of appropriate devices for work, ...).",as.cq,studentwell-track:learning,57,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.cq_4,as.cq_4,4. that I do not have a workspace where I can work without any interruptions.,as.cq,studentwell-track:learning,58,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.cq_5,as.cq_5,5. that so many things distract me.,as.cq,studentwell-track:learning,59,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.dl_1,as.dl_1,1. I am able to work well with the forms of digital teaching and learning currently being used.,as.dl,studentwell-track:learning,61,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.dl_2,as.dl_2,2. Most of my instructors are familiar with digital teaching.,as.dl,studentwell-track:learning,62,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.dl_3,as.dl_3,3. I feel well-supported by my course instructors in the current situation.,as.dl,studentwell-track:learning,63,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.dl_4,as.dl_4,4. Most of my course instructors keep in regular contact with their students.,as.dl,studentwell-track:learning,64,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.pa_1,as.pa_1,1. I feel good,as.pa,studentwell-track:emotional,66,Spring 2022,"1. Very often
+2. Often
+3. Sometimes
+4. Almost never
+5. Never",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.pa_2,as.pa_2,2. I feel content,as.pa,studentwell-track:emotional,67,Spring 2022,"1. Very often
+2. Often
+3. Sometimes
+4. Almost never
+5. Never",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.pa_3,as.pa_3,"3. Even though things are tough right now, I think everything will be okay.",as.pa,studentwell-track:emotional,68,Spring 2022,"1. Very often
+2. Often
+3. Sometimes
+4. Almost never
+5. Never",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.pa_4,as.pa_4,4. I feel unsafe because of the global political situation.,as.pa,studentwell-track:emotional,69,Spring 2022,"1. Very often
+2. Often
+3. Sometimes
+4. Almost never
+5. Never",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lm_1,as.lm_1,1. doing work for university is really fun.,as.lm,studentwell-track:academic,71,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lm_2,as.lm_2,2. I really enjoy studying and working for university,as.lm,studentwell-track:academic,72,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lm_3,as.lm_3,3. I find studying for university really exciting.,as.lm,studentwell-track:academic,73,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.comp_1,as.comp_1,1. I am dealing well with the demands of my studies.,as.comp,studentwell-track:academic,75,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.comp_2,as.comp_2,2. I have no doubts about whether I am capable of doing well in my studies.,as.comp,studentwell-track:academic,76,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.comp_3,as.comp_3,3. I am managing to make progress in studying for university.,as.comp,studentwell-track:academic,77,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.auto_1,as.auto_1,1. I can define my own areas of focus in my studies,as.auto,studentwell-track:learning,79,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.auto_2,as.auto_2,2. I can perform tasks in the way that best suits me.,as.auto,studentwell-track:learning,80,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.sr_1,as.sr_1,I feel a sense of belonging with my fellow students.,as.sr,studentwell-track:social,82,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.sr_2,as.sr_2,I feel that my fellow students support me.,as.sr,studentwell-track:social,83,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.sr_3,as.sr_3,I feel a sense of belonging with the students in my year group and study programme.,as.sr,studentwell-track:social,84,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.sr_4,as.sr_4,I feel a sense of belonging to my study programme.,as.sr,studentwell-track:social,85,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.sr_5,as.sr_5,I feel a sense of belonging to my faculty.,as.sr,studentwell-track:social,86,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.sr_6,as.sr_6,I feel a sense of belonging to my university.,as.sr,studentwell-track:social,87,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.sr_7,as.sr_7,"I feel a sense of belonging with the people who are important to me (e.g., friends and family).",as.sr,studentwell-track:social,88,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_1,as.lone_1,How often do you feel that you have no friends?,as.lone,studentwell-track:social,90,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_2,as.lone_2,How often do you feel left out?,as.lone,studentwell-track:social,91,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_3,as.lone_3,How often do you feel isolated from others?,as.lone,studentwell-track:social,92,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_4,as.lone_4,I feel that I am part of a group of friends.,as.lone,studentwell-track:social,93,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_5,as.lone_5,I have a lot in common with the people around me.,as.lone,studentwell-track:social,94,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_6,as.lone_6,I can find companionship when I want it.,as.lone,studentwell-track:social,95,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_7,as.lone_7,There are people I feel very close to.,as.lone,studentwell-track:social,96,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_8,as.lone_8,My relationships are superficial.,as.lone,studentwell-track:social,97,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_9,as.lone_9,No one really knows me well.,as.lone,studentwell-track:social,98,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_10,as.lone_10,There are people who truly understand me.,as.lone,studentwell-track:social,99,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_11,as.lone_11,There are people I can talk to about my concerns.,as.lone,studentwell-track:social,100,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lone_12,as.lone_12,I feel lonely.,as.lone,studentwell-track:social,101,Spring 2022,"Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.time_1,as.time_1,1. I make a plan for everything I need to do.,as.time,studentwell-track:learning,103,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.time_2,as.time_2,2. I reserve specific times for studying each day.,as.time,studentwell-track:learning,104,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.time_3,as.time_3,3. I consider what exactly I need to do.,as.time,studentwell-track:learning,105,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.time_4,as.time_4,4. I plan what I want to accomplish in each learning session.,as.time,studentwell-track:learning,106,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.time_5,as.time_5,5. I achieve a good work-life balance.,as.time,studentwell-track:learning,107,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.meta_1,as.meta_1,"1. I try to motivate myself (e.g., through rewards for each completed task).",as.meta,studentwell-track:learning,109,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.meta_2,as.meta_2,2. I use different learning and working strategies.,as.meta,studentwell-track:learning,110,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.meta_3,as.meta_3,"3. When I succeed at a difficult task, I reflect on which strategies were and were not useful.",as.meta,studentwell-track:learning,111,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.meta_4,as.meta_4,4. I seek out feedback when I need it.,as.meta,studentwell-track:learning,112,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.procras_1,as.procras_1,1. I postpone tasks until the last minute.,as.procras,studentwell-track:learning,114,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.procras_2,as.procras_2,2. I often do not manage to start a task when I set out to so.,as.procras,studentwell-track:learning,115,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.procras_3,as.procras_3,3. I only start working on a task when I really need to,as.procras,studentwell-track:learning,116,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.pers1,as.pers1,"When I start a study task, I finish it.",as.pers,studentwell-track:learning,118,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.pers2,as.pers2,"When I make plans to study, I stick to them.",as.pers,studentwell-track:learning,119,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.pers3,as.pers3,"When I make a study plan, I stick to it.",as.pers,studentwell-track:learning,120,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.cocc_1,as.cocc_1,"1. Another career choice might be more satisfying to me, and more in line with my goals.",as.cocc,studentwell-track:academic,122,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.cocc_2,as.cocc_2,"2. If I had been completely free to choose my field of study, I would not have chosen my current study program.",as.cocc,studentwell-track:academic,123,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.cocc_3,as.cocc_3,3. I currently consider my career choice to be absolutely right.,as.cocc,studentwell-track:academic,124,Spring 2022,"Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_1,as.ident_1,I have decided on a direction for my life that I intend to follow.,as.ident,studentwell-track:academic,126,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_2,as.ident_2,I actively weigh different directions that I could pursue in my life.,as.ident,studentwell-track:academic,127,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_3,as.ident_3,I am uncertain about what I truly want to achieve in my life.,as.ident,studentwell-track:academic,128,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_4,as.ident_4,My plans for the future give me confidence.,as.ident,studentwell-track:academic,129,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_5,as.ident_5,I actively think about the future goals I am working towards.,as.ident,studentwell-track:academic,130,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_6,as.ident_6,I know which direction I am heading in my life.,as.ident,studentwell-track:academic,131,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_7,as.ident_7,I consider different future goals that might suit me.,as.ident,studentwell-track:academic,132,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_8,as.ident_8,I worry about what I want from life.,as.ident,studentwell-track:academic,133,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_9,as.ident_9,My plans for the future make me feel confident.,as.ident,studentwell-track:academic,134,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_10,as.ident_10,I actively reflect on my future goals and how to achieve them.,as.ident,studentwell-track:academic,135,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_11,as.ident_11,I am still searching for a direction in my life.,as.ident,studentwell-track:academic,136,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.ident_12,as.ident_12,I reflect on the plans I have already made for the future.,as.ident,studentwell-track:academic,137,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.financ_1,as.financ_1,The COVID-19 pandemic has negatively affected my financial situation.,as.financ,studentwell-track:financial,139,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.financ_2,as.financ_2,I have lost employment income because of the COVID-19 pandemic.,as.financ,studentwell-track:financial,140,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_1,crafting_1,I ask my fellow students for advice.,crafting,studentwell-track:learning,142,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_2,crafting_2,I try to develop my study skills.,crafting,studentwell-track:learning,143,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_3,crafting_3,I view periods with a lighter study workload as opportunities to start new projects.,crafting,studentwell-track:learning,144,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_4,crafting_4,I try to learn new things while studying.,crafting,studentwell-track:learning,145,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_5,crafting_5,I try to avoid emotionally demanding situations in my studies.,crafting,studentwell-track:learning,146,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_6,crafting_6,"I regularly take on additional tasks, even if they do not contribute to my course performance.",crafting,studentwell-track:learning,147,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_7,crafting_7,I try to ensure that I use my study skills to the best of my ability.,crafting,studentwell-track:learning,148,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_8,crafting_8,I ask others for feedback on my performance in my studies.,crafting,studentwell-track:learning,149,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_9,crafting_9,I actively volunteer to participate in interesting projects.,crafting,studentwell-track:learning,150,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_10,crafting_10,I try to avoid mentally demanding situations in my studies.,crafting,studentwell-track:learning,151,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_11,crafting_11,I organize my studies so that I do not have to concentrate for too long at a time.,crafting,studentwell-track:learning,152,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_12,crafting_12,I look to my teacher for inspiration.,crafting,studentwell-track:learning,153,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_13,crafting_13,I improve study processes or practices to make my studies easier.,crafting,studentwell-track:learning,154,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_14,crafting_14,I look for ways to study more efficiently.,crafting,studentwell-track:learning,155,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:crafting_15,crafting_15,I change study processes or practices that delay my studies.,crafting,studentwell-track:learning,156,Spring 2022,"Never
+Sometimes
+Regularly
+Often
+Very often",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:resil_1,resil_1,I tend to bounce back quickly after hard times.,resil,studentwell-track:emotional,158,Spring 2022,"Strongly disagree
+Disagree
+Somewhere in between
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:resil_2,resil_2,I have a hard time making it through stressful events.,resil,studentwell-track:emotional,159,Spring 2022,"Strongly disagree
+Disagree
+Somewhere in between
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:resil_3,resil_3,It does not take me long to recover from stressful situations.,resil,studentwell-track:emotional,160,Spring 2022,"Strongly disagree
+Disagree
+Somewhere in between
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:resil_4,resil_4,"When something bad happens, it is difficult for me to move forward with my life.",resil,studentwell-track:emotional,161,Spring 2022,"Strongly disagree
+Disagree
+Somewhere in between
+Agree
+Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:flex_1,flex_1,I am able to study effectively regardless of my personal concerns.,flex,studentwell-track:emotional,163,Spring 2022,"1. Never, 7. Always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:flex_2,flex_2,I can acknowledge the mistakes I make in my studies and still succeed.,flex,studentwell-track:emotional,164,Spring 2022,"1. Never, 7. Always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:flex_3,flex_3,I am able to study effectively even when I feel nervous about something.,flex,studentwell-track:emotional,165,Spring 2022,"1. Never, 7. Always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:flex_4,flex_4,My worries do not prevent me from succeeding.,flex,studentwell-track:emotional,166,Spring 2022,"1. Never, 7. Always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:flex_5,flex_5,I am able to perform as required in my studies regardless of how I feel.,flex,studentwell-track:emotional,167,Spring 2022,"1. Never, 7. Always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:flex_6,flex_6,I am able to study effectively even when I doubt myself.,flex,studentwell-track:emotional,168,Spring 2022,"1. Never, 7. Always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:flex_7,flex_7,My thoughts and feelings do not prevent me from studying.,flex,studentwell-track:emotional,169,Spring 2022,"1. Never, 7. Always",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palvelu_1,palvelu_1,Mental health services provided by the Finnish Student Health Service (FSHS),palvelu,studentwell-track:support,171,Spring 2022,"1 yes, 0 no",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palvelu_2,palvelu_2,Study psychologist services,palvelu,studentwell-track:support,172,Spring 2022,"1 yes, 0 no",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palvelu_3,palvelu_3,Academic advising,palvelu,studentwell-track:support,173,Spring 2022,"1 yes, 0 no",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palvelu_4,palvelu_4,"Digital support services (e.g., Sekasin Chat or Nyyti), please specify",palvelu,studentwell-track:support,174,Spring 2022,"1 yes, 0 no",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palvelu_5,palvelu_5,"Other services, please specify",palvelu,studentwell-track:support,175,Spring 2022,"1 yes, 0 no",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palvelu_6,palvelu_6,I have not received the support I needed.,palvelu,studentwell-track:support,176,Spring 2022,"1 yes, 0 no",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palvelu_7,palvelu_7,I have not used any services.,palvelu,studentwell-track:support,177,Spring 2022,"1 yes, 0 no",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palveluhyo_1,palveluhyo_1,Mental health services provided by the Finnish Student Health Service (FSHS),palveluhyo,studentwell-track:support,179,Spring 2022,"1. not at all, 5. very helpful",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palveluhyo_2,palveluhyo_2,Study psychologist services,palveluhyo,studentwell-track:support,180,Spring 2022,"1. not at all, 5. very helpful",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palveluhyo_3,palveluhyo_3,Academic advising,palveluhyo,studentwell-track:support,181,Spring 2022,"1. not at all, 5. very helpful",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palveluhyo_4,palveluhyo_4,"Digital support services (e.g., Sekasin Chat or Nyyti), please specify",palveluhyo,studentwell-track:support,182,Spring 2022,"1. not at all, 5. very helpful",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:palveluhyo_5,palveluhyo_5,"Other services, please specify",palveluhyo,studentwell-track:support,183,Spring 2022,"1. not at all, 5. very helpful",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:Duration_in_seconds,Duration_in_seconds,duration in seconds,administration,studentwell-track:metadata,3,Spring 2022,,Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:Duration_reliability,Duration_reliability,Duration per item over 1 s,administration,studentwell-track:metadata,4,Spring 2022,"1. Over 1 sec, 2. Less than 1 sec",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:seconds_per_item,seconds_per_item,Seconds per item,administration,studentwell-track:metadata,5,Spring 2022,,Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.gender,as.gender,Gender,background,studentwell-track:context,6,Spring 2022,"1 Female, 2 Male, 3. Other",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.age,as.age,Age,background,studentwell-track:context,7,Spring 2022,"20 or younger
+21–25 years
+26–30 years
+31 or older",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.living,as.living,Do you live alone?,background,studentwell-track:context,8,Spring 2022,"1. Yes, 2. No",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.moving,as.moving,Did you move to the city where you are studying during the 2020–2021 academic year?,background,studentwell-track:context,9,Spring 2022,"1. Yes, 2. No",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.field,as.field,What is your field of education?,background,studentwell-track:context,10,Spring 2022,"1. Education and humanities
+2. Social sciences and law
+3. Natural sciences
+4. Agriculture and forestry
+5. Health and welfare",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.start,as.start,Which year are you in?,background,studentwell-track:context,11,Spring 2022,"1. 1 year, 2. 2 years, 3. 3 years, 4. 4 years, 5. 5 years, 6. more than 5 years",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.lahi,as.lahi,How willing are you to return to in-person teaching?,background,studentwell-track:context,12,Spring 2022,"1. Not at all, 10. Very",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.eta,as.eta,What proportion of your studies is conducted remotely?,background,studentwell-track:context,13,Spring 2022,"0%, 20%, 40%, 60%, 80%, 100%",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.success,as.success,How well have your studies progressed so far?,background,studentwell-track:context,14,Spring 2022,"1. Extremely well, 5. Not well",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.grades.import,as.grades.import,How important is it to you to receive good grades?,background,studentwell-track:context,15,Spring 2022,"1. Very important, 5. Not important",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.opiskyky,as.opiskyky,How would you rate your current ability to study?,background,studentwell-track:context,16,Spring 2022,"Please respond on a scale from 0 to 100, where 0 = I have been completely unable to study and 100 = my ability to study is better than ever.",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.kela,as.kela,Have you completed the number of credits required by Kela during the past year?,background,studentwell-track:context,17,Spring 2022,"1. Yes, 2. No",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.employ.curr,as.employ.curr,Did you work during the COVID-19 pandemic?,background,studentwell-track:context,18,Spring 2022,"0. No, 1. Yes, at home, 2. Yes, at least partly outside the home",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:as.care,as.care,Do you have dependent children in your household?,background,studentwell-track:context,19,Spring 2022,"1. Yes, 2. No",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review
+helsinki-2022-spring:variable:purku,purku,What do you think about the following statement? I think that my study programme has managed the initial return to in-person teaching well.,purku,studentwell-track:context,184,Spring 2022,"1. Strongly disagree, 7. Strongly agree",Project grouping of codebook variables; not an official or validated scale,draft_for_TA_review

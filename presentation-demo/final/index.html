@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudentWell · Campus support finder</title>
+<style>
+:root{font:100%/1.55 "Inter",system-ui,sans-serif;color:#17332e;background:#eef5f0}
+*{box-sizing:border-box}
+body{margin:0}
+header{padding:1.1rem max(1.4rem,calc((100vw - 62rem)/2));background:#153a32;color:#fff;display:flex;align-items:center;gap:.65rem;font-weight:700;font-size:1.18rem;letter-spacing:.025em}
+.mark{height:1.25rem;width:1.25rem;border:.22rem solid #b6e2ad;border-radius:50%;display:inline-block}
+main{max-width:62rem;margin:auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.05;letter-spacing:-.045em;margin:0 0 .65rem}
+.intro{font-size:1.1rem;color:#3e5b52;margin:0 0 1.5rem}
+.panel{background:white;border:1px solid #cfdfd3;border-radius:1rem;padding:clamp(1rem,4vw,1.8rem);margin:0 0 1.1rem}
+label{display:block;font-weight:700;margin-bottom:.45rem}
+textarea{width:100%;padding:.75rem;min-height:5.5rem;border:1px solid #899f92;border-radius:.55rem;resize:vertical;font:inherit;color:inherit}
+button{font:inherit;font-weight:650;cursor:pointer;border-radius:.55rem;padding:.55rem .85rem;background:#e6f2e8;border:1px solid #c1d6c6;color:#17332e}
+button[type=submit]{color:white;background:#21594a;border-color:#21594a}
+.actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.8rem}
+:focus-visible{outline:3px solid #537bda;outline-offset:3px}
+h2,h3,p{margin:.2rem 0 .6rem}
+h3{font-size:1.22rem}
+.match{border-top:1px solid #d8e6da;padding:1rem 0 .4rem;margin-top:1rem}
+a{font-weight:700;color:#21594a}
+summary{cursor:pointer;margin-top:.9rem;color:#3e5b52}
+small{color:#3e5b52}
+</style>
+<header><span class="mark" aria-hidden="true"></span> StudentWell</header>
+<main>
+<h1>Find campus support</h1>
+<p class="intro">Tell us what you’re having trouble with. You can ask about writing, coursework, social connection, or mental health support.</p>
+<form class="panel" id="lookup">
+<label for="request">What would you like help with?</label>
+<textarea id="request" required maxlength="500" placeholder="For example, I’m struggling to organize my course paper."></textarea>
+<div class="actions"><button type="submit">Find support</button></div>
+<div class="actions" aria-label="Try an example">
+<button type="button" data-example="I’m struggling to organize my course paper.">Writing example</button>
+<button type="button" data-example="I’m struggling with stress.">Stress example</button>
+<button type="button" data-example="I need academic help.">Broad request</button>
+<button type="button" data-example="I need help paying rent.">Outside the directory</button>
+</div>
+</form>
+<section class="panel" id="result" aria-live="polite" hidden></section>
+<small>Demo directory from one institution. Check the source for current availability and eligibility.</small>
+</main>
+<script id="directory" type="application/json">__DIRECTORY__</script>
+<script id="mental-health-vocabulary" type="application/json">__MENTAL_HEALTH_VOCABULARY__</script>
+<script id="survey-concern-vocabulary" type="application/json">__SURVEY_CONCERN_VOCABULARY__</script>
+<script>
+const surveyVocabulary = JSON.parse(document.querySelector('#survey-concern-vocabulary').textContent);
+const mentalHealth = JSON.parse(document.querySelector('#mental-health-vocabulary').textContent);
+const directory = JSON.parse(document.querySelector('#directory').textContent);
+const live = location.protocol === 'http:' || location.protocol === 'https:';
+let activeRequest = 0;
+const form = document.querySelector('#lookup');
+const input = document.querySelector('#request');
+const result = document.querySelector('#result');
+
+function classify(request) {
+  const words = request.toLowerCase().normalize('NFKC').replace(/[‘’]/g, "'").replace(/\s+/g, ' ');
+  const padded = ' ' + words.replace(/[^a-z0-9'-]+/g, ' ') + ' ';
+  const mentalRequest = padded.replace(/\bstress tests?\b/g, ' ');
+  const shortRequest = padded.trim();
+  const selfReport = shortRequest.replace(/^(?:i'm|im|i am|i feel|feeling) /, '');
+  const mentionsMentalHealth = mentalHealth.shorthand.includes(selfReport) ||
+    mentalHealth.aliases.some(alias => mentalRequest.includes(' ' + alias + ' '));
+  const concerns = [
+    ['Writing difficulty', /\b(writ(?:e|ing|ten)|essay|draft|thesis|dissertation|course paper|term paper|research paper)\b/],
+    ['Academic difficulty', /\b(tutor(?:ing)?|math|calculus|homework|course material|course content|understand (?:my |the )?course)\b/],
+    ['Social isolation', /\b(lonely|loneliness|isolated|social isolation|make friends|meet people)\b/]
+  ].filter(([, pattern]) => pattern.test(words)).map(([label]) => label);
+  if (mentionsMentalHealth) concerns.unshift(mentalHealth.label);
+  const surveyRoutes = surveyVocabulary
+    .filter(item => item.phrases.some(phrase => padded.includes(' ' + phrase + ' ')))
+    .map(item => item.route);
+  const matches = [...new Set([...concerns, ...surveyRoutes.filter(route => route !== 'clarify')])];
+  if (surveyRoutes.includes('clarify') && !matches.length) return {status:'clarify'};
+  if (matches.length === 1) return {status:'match', concern:matches[0]};
+  if (matches.length > 1 || /\b(academic|school|stud(?:y|ies|ying)|classes|coursework)\b/.test(words)) {
+    return {status:'clarify'};
+  }
+  return {status:'unmatched'};
+}
+
+function lookup(request) {
+  const route = classify(request);
+  if (route.status !== 'match') return route;
+  const matches = directory.filter(row => row.concern === route.concern &&
+    (route.concern !== 'Academic difficulty' || row.service === 'Peer Tutoring'));
+  return matches.length ? {...route, matches} : {status:'unmatched'};
+}
+
+function add(parent, tag, text) {
+  const element = document.createElement(tag);
+  element.textContent = text;
+  parent.append(element);
+  return element;
+}
+
+async function show(request) {
+  const id = ++activeRequest;
+  let reply = live ? classify(request) : lookup(request);
+  if (live && reply.status === 'match') {
+    result.hidden = false;
+    result.replaceChildren();
+    add(result, 'p', 'Looking up campus support…');
+    try {
+      const response = await fetch('/api/lookup', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({concern: reply.concern})
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error);
+      reply = data.matches.length ? {...reply, ...data} : {status:'unmatched'};
+    } catch (error) {
+      if (id !== activeRequest) return;
+      result.replaceChildren();
+      add(result, 'p', error.message || 'The live lookup is unavailable.');
+      return;
+    }
+  }
+  if (id !== activeRequest) return;
+  result.replaceChildren();
+  result.hidden = false;
+  if (reply.status === 'clarify') {
+    add(result, 'h2', 'What kind of help do you need?');
+    add(result, 'p', 'Choose the kind of support you’d like to start with.');
+    const actions = add(result, 'div', '');
+    actions.className = 'actions';
+    for (const [label, example] of [['Organizing a paper','I need help writing a paper.'],['Understanding coursework','I need help understanding course material.'],['Mental health support','I need mental health support.'],['Social connection','I feel lonely and want to meet people.']]) {
+      const button = add(actions, 'button', label);
+      button.type = 'button';
+      button.addEventListener('click', () => useExample(example));
+    }
+    return;
+  }
+  if (reply.status === 'unmatched') {
+    add(result, 'h2', 'No match in this directory');
+    add(result, 'p', 'Try a more specific phrase, such as “I feel sad” or “I need help with my coursework.”');
+    return;
+  }
+
+  add(result, 'h2', 'Support you can explore');
+  if (reply.reply) add(result, 'p', reply.reply);
+  if (live) add(result, 'small', reply.reply
+    ? 'Live PuppyGraph results · Local model reply'
+    : 'Live PuppyGraph results · Direct evidence');
+  for (const row of reply.matches) {
+    const article = add(result, 'article', '');
+    article.className = 'match';
+    add(article, 'h3', row.service);
+    add(article, 'p', row.reason);
+    add(article, 'p', 'Eligibility — ' + row.eligibility);
+    const source = add(article, 'a', 'View the original service page');
+    source.href = row.source;
+    source.target = '_blank';
+    source.rel = 'noopener noreferrer';
+    const evidence = add(article, 'details', '');
+    add(evidence, 'summary', 'How this match was found');
+    add(evidence, 'p', reply.concern + ' ← Service mapping → ' + row.service);
+    add(evidence, 'p', live
+      ? 'Retrieved from PuppyGraph in ' + reply.graph_ms + ' ms.'
+      : 'Source evidence comes from the exported PuppyGraph directory.');
+  }
+}
+
+function useExample(value) {
+  input.value = value;
+  show(value);
+}
+
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const request = input.value.trim();
+  if (!request) { input.focus(); return; }
+  show(request);
+});
+for (const button of form.querySelectorAll('[data-example]')) {
+  button.addEventListener('click', () => useExample(button.dataset.example));
+}
+</script>
+</html>

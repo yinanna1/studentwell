@@ -1,0 +1,25 @@
+name: studentwell-puppygraph
+services:
+  puppygraph:
+    image: puppygraph/puppygraph:latest
+    environment:
+      PUPPYGRAPH_USERNAME: puppygraph
+      PUPPYGRAPH_PASSWORD: "${STUDENTWELL_GRAPH_PASSWORD:?Set STUDENTWELL_GRAPH_PASSWORD}"
+    ports:
+      - "127.0.0.1:18081:8081"
+      - "127.0.0.1:18687:7687"
+    depends_on:
+      postgres:
+        condition: service_healthy
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: studentwell
+      POSTGRES_PASSWORD: "${STUDENTWELL_POSTGRES_PASSWORD:?Set STUDENTWELL_POSTGRES_PASSWORD}"
+    volumes:
+      - ./seed.sql:/docker-entrypoint-initdb.d/01-studentwell.sql:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "studentwell"]
+      interval: 3s
+      timeout: 3s
+      retries: 15

@@ -1,0 +1,9 @@
+name: studentwell-final
+services:
+  model:
+    image: ghcr.io/ggml-org/llama.cpp:server
+    ports:
+      - "127.0.0.1:18089:8080"
+    volumes:
+      - ../../build/final-defense/model:/models:ro
+    command: ["-m", "/models/qwen2.5-0.5b-instruct-q4_k_m.gguf", "--host", "0.0.0.0", "-c", "2048", "-t", "4"]

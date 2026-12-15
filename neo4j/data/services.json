@@ -1,0 +1,165 @@
+{
+  "scope": "University student-support resource-discovery prototype. Initial records form one source-specific sample, not an exhaustive or universal service directory.",
+  "reviewed_at": "2026-10-28",
+  "sources": [
+    {
+      "id": "src-writing",
+      "title": "Writing Center source",
+      "url": "https://cssh.northeastern.edu/writingcenter/",
+      "summary": "Writing assistance across disciplines for students, staff, faculty, and alumni at the source institution."
+    },
+    {
+      "id": "src-peer",
+      "title": "College of Science academic advising and resources",
+      "url": "https://cos.northeastern.edu/college-of-science-life/advising-student-resources/",
+      "summary": "Lists peer tutoring as a free resource for undergraduates enrolled in courses at the source institution."
+    },
+    {
+      "id": "src-csi",
+      "title": "Center for Student Involvement student organizations",
+      "url": "https://csi.studentlife.northeastern.edu/student-organizations/",
+      "summary": "CSI oversees recognized student organizations. Membership and participation conditions depend on the organization."
+    },
+    {
+      "id": "src-groups",
+      "title": "Center for Spirituality, Dialogue, and Service student groups",
+      "url": "https://spirituallife.northeastern.edu/student-groups/",
+      "summary": "Lists religious, spiritual, and related groups for the source university community, with exceptions noted on the page."
+    },
+    {
+      "id": "src-campus-mental-health",
+      "title": "University Health and Counseling Services mental health resources",
+      "url": "https://uhcs.northeastern.edu/findnortheastern/",
+      "summary": "The official campus resource page lists counseling, peer support, and self-guided options with distinct eligibility criteria."
+    }
+  ],
+  "concerns": [
+    {
+      "id": "academic-difficulty",
+      "name": "Academic difficulty",
+      "category": "Academic"
+    },
+    {
+      "id": "writing-difficulty",
+      "name": "Writing difficulty",
+      "category": "Academic"
+    },
+    {
+      "id": "social-isolation",
+      "name": "Social isolation",
+      "category": "Social"
+    },
+    {
+      "id": "mental-health-support",
+      "name": "Mental health support",
+      "category": "Wellbeing"
+    }
+  ],
+  "services": [
+    {
+      "id": "writing-center",
+      "name": "Writing Center consultations",
+      "provider": "Writing Center",
+      "provider_id": "writing-center-unit",
+      "source_id": "src-writing",
+      "description": "Consultations supporting writing across disciplines.",
+      "eligibility": "Students, staff, faculty, and alumni of the source institution.",
+      "eligibility_status": "stated",
+      "eligibility_source_id": "src-writing"
+    },
+    {
+      "id": "peer-tutoring",
+      "name": "Peer Tutoring",
+      "provider": "Peer Tutoring",
+      "provider_id": "peer-tutoring-unit",
+      "source_id": "src-peer",
+      "description": "Peer tutoring for undergraduate coursework.",
+      "eligibility": "Undergraduate students actively enrolled in courses. Confirm course coverage and booking details with the program.",
+      "eligibility_status": "stated",
+      "eligibility_source_id": "src-peer"
+    },
+    {
+      "id": "student-organizations",
+      "name": "Student organization discovery",
+      "provider": "Center for Student Involvement",
+      "provider_id": "csi",
+      "source_id": "src-csi",
+      "description": "Discovery of recognized student organizations through CSI.",
+      "eligibility": null,
+      "eligibility_status": "unknown",
+      "eligibility_source_id": null
+    },
+    {
+      "id": "spiritual-community-groups",
+      "name": "Spiritual and related community groups",
+      "provider": "Center for Spirituality, Dialogue, and Service",
+      "provider_id": "csds",
+      "source_id": "src-groups",
+      "description": "Directory of religious, spiritual, and related groups.",
+      "eligibility": "Members of the source university community unless a group states otherwise. Check individual group conditions.",
+      "eligibility_status": "stated",
+      "eligibility_source_id": "src-groups"
+    },
+    {
+      "id": "campus-mental-health-resources",
+      "name": "Campus mental health resources",
+      "provider": "University Health and Counseling Services",
+      "provider_id": "university-health-counseling",
+      "source_id": "src-campus-mental-health",
+      "description": "Official directory of campus mental health support options.",
+      "eligibility": "Options vary by enrollment and campus. Check the official page for eligibility for each option.",
+      "eligibility_status": "stated",
+      "eligibility_source_id": "src-campus-mental-health"
+    }
+  ],
+  "mappings": [
+    {
+      "id": "m-writing-academic",
+      "service_id": "writing-center",
+      "concern_id": "academic-difficulty",
+      "source_id": "src-writing",
+      "basis": "project_interpretation",
+      "rationale": "Writing assistance may be relevant when academic difficulty involves writing. Broad academic difficulty alone does not imply this is the right service."
+    },
+    {
+      "id": "m-writing-specific",
+      "service_id": "writing-center",
+      "concern_id": "writing-difficulty",
+      "source_id": "src-writing",
+      "basis": "service_purpose_alignment",
+      "rationale": "The source describes support with written and visual communication."
+    },
+    {
+      "id": "m-peer-academic",
+      "service_id": "peer-tutoring",
+      "concern_id": "academic-difficulty",
+      "source_id": "src-peer",
+      "basis": "service_purpose_alignment",
+      "rationale": "The source describes tutoring for undergraduate coursework. Eligibility must be checked separately."
+    },
+    {
+      "id": "m-csi-social",
+      "service_id": "student-organizations",
+      "concern_id": "social-isolation",
+      "source_id": "src-csi",
+      "basis": "project_interpretation",
+      "rationale": "Participation in interest groups is a possible route to social connection. The source does not establish treatment or a measured reduction in isolation."
+    },
+    {
+      "id": "m-groups-social",
+      "service_id": "spiritual-community-groups",
+      "concern_id": "social-isolation",
+      "source_id": "src-groups",
+      "basis": "project_interpretation",
+      "rationale": "Community groups may offer opportunities for connection for interested students. This is an interpretation, not evidence of wellbeing improvement."
+    },
+    {
+      "id": "m-campus-mental-health",
+      "service_id": "campus-mental-health-resources",
+      "concern_id": "mental-health-support",
+      "source_id": "src-campus-mental-health",
+      "basis": "service_purpose_alignment",
+      "rationale": "The official university page lists counseling, peer support, and self-guided resources."
+    }
+  ]
+}

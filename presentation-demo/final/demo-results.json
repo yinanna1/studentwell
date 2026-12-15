@@ -1,0 +1,242 @@
+{
+  "cases": [
+    {
+      "input": "I’m struggling to organize my course paper.",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Writing Center consultations",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Writing Center consultations",
+            "reason": "The source describes support with written and visual communication.",
+            "eligibility": "Students, staff, faculty, and alumni of the source institution.",
+            "source": "https://cssh.northeastern.edu/writingcenter/"
+          }
+        ],
+        "reply": "The Writing Center consultations offer support with written and visual communication.",
+        "graph_ms": 467,
+        "total_ms": 1542
+      }
+    },
+    {
+      "input": "I need academic help.",
+      "expectedRoute": "What kind of help do you need?",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "input": "I need help paying rent.",
+      "expectedRoute": "No match in this directory",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "input": "I need help understanding course material.",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Peer Tutoring",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Peer Tutoring",
+            "reason": "The source describes tutoring for undergraduate coursework. Eligibility must be checked separately.",
+            "eligibility": "Undergraduate students actively enrolled in courses. Confirm course coverage and booking details with the program.",
+            "source": "https://cos.northeastern.edu/college-of-science-life/advising-student-resources/"
+          }
+        ],
+        "reply": null,
+        "graph_ms": 175,
+        "total_ms": 340
+      }
+    },
+    {
+      "input": "I’m drowning in schoolwork",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Campus mental health resources",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Campus mental health resources",
+            "reason": "The official university page lists counseling, peer support, and self-guided resources.",
+            "eligibility": "Options vary by enrollment and campus. Check the official page for eligibility for each option.",
+            "source": "https://uhcs.northeastern.edu/findnortheastern/"
+          }
+        ],
+        "reply": null,
+        "graph_ms": 171,
+        "total_ms": 171
+      }
+    },
+    {
+      "input": "I can’t concentrate",
+      "expectedRoute": "What kind of help do you need?",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "input": "I feel left out by my classmates",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Spiritual and related community groups",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Spiritual and related community groups",
+            "reason": "Community groups may offer opportunities for connection for interested students. This is an interpretation, not evidence of wellbeing improvement.",
+            "eligibility": "Members of the source university community unless a group states otherwise. Check individual group conditions.",
+            "source": "https://spirituallife.northeastern.edu/student-groups/"
+          },
+          {
+            "service": "Student organization discovery",
+            "reason": "Participation in interest groups is a possible route to social connection. The source does not establish treatment or a measured reduction in isolation.",
+            "eligibility": "Check with the provider.",
+            "source": "https://csi.studentlife.northeastern.edu/student-organizations/"
+          }
+        ],
+        "reply": "Spiritual and related community groups may offer opportunities for connection for interested students, but this is an interpretation, not evidence of wellbeing improvement.",
+        "graph_ms": 148,
+        "total_ms": 684
+      }
+    },
+    {
+      "input": "I need a quiet workspace",
+      "expectedRoute": "No match in this directory",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "input": "depress",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Campus mental health resources",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Campus mental health resources",
+            "reason": "The official university page lists counseling, peer support, and self-guided resources.",
+            "eligibility": "Options vary by enrollment and campus. Check the official page for eligibility for each option.",
+            "source": "https://uhcs.northeastern.edu/findnortheastern/"
+          }
+        ],
+        "reply": null,
+        "graph_ms": 186,
+        "total_ms": 186
+      }
+    },
+    {
+      "input": "im depress",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Campus mental health resources",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Campus mental health resources",
+            "reason": "The official university page lists counseling, peer support, and self-guided resources.",
+            "eligibility": "Options vary by enrollment and campus. Check the official page for eligibility for each option.",
+            "source": "https://uhcs.northeastern.edu/findnortheastern/"
+          }
+        ],
+        "reply": null,
+        "graph_ms": 178,
+        "total_ms": 178
+      }
+    },
+    {
+      "input": "I feel sad",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Campus mental health resources",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Campus mental health resources",
+            "reason": "The official university page lists counseling, peer support, and self-guided resources.",
+            "eligibility": "Options vary by enrollment and campus. Check the official page for eligibility for each option.",
+            "source": "https://uhcs.northeastern.edu/findnortheastern/"
+          }
+        ],
+        "reply": null,
+        "graph_ms": 176,
+        "total_ms": 176
+      }
+    },
+    {
+      "input": "depress the button",
+      "expectedRoute": "No match in this directory",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "input": "im struggling with stress",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Campus mental health resources",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Campus mental health resources",
+            "reason": "The official university page lists counseling, peer support, and self-guided resources.",
+            "eligibility": "Options vary by enrollment and campus. Check the official page for eligibility for each option.",
+            "source": "https://uhcs.northeastern.edu/findnortheastern/"
+          }
+        ],
+        "reply": null,
+        "graph_ms": 145,
+        "total_ms": 145
+      }
+    },
+    {
+      "input": "I feel burned out and overwhelmed.",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Campus mental health resources",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Campus mental health resources",
+            "reason": "The official university page lists counseling, peer support, and self-guided resources.",
+            "eligibility": "Options vary by enrollment and campus. Check the official page for eligibility for each option.",
+            "source": "https://uhcs.northeastern.edu/findnortheastern/"
+          }
+        ],
+        "reply": null,
+        "graph_ms": 153,
+        "total_ms": 153
+      }
+    },
+    {
+      "input": "I’m anxious and stressed about my essay.",
+      "expectedRoute": "What kind of help do you need?",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "input": "I need to run a stress test.",
+      "expectedRoute": "No match in this directory",
+      "passed": true,
+      "actual": null
+    },
+    {
+      "input": "I’m struggling with mental health issure",
+      "expectedRoute": "Support you can explore",
+      "expectedService": "Campus mental health resources",
+      "passed": true,
+      "actual": {
+        "matches": [
+          {
+            "service": "Campus mental health resources",
+            "reason": "The official university page lists counseling, peer support, and self-guided resources.",
+            "eligibility": "Options vary by enrollment and campus. Check the official page for eligibility for each option.",
+            "source": "https://uhcs.northeastern.edu/findnortheastern/"
+          }
+        ],
+        "reply": null,
+        "graph_ms": 203,
+        "total_ms": 203
+      }
+    }
+  ]
+}

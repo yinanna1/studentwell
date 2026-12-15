@@ -1,0 +1,2475 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:sv="https://example.org/studentwell/survey#">
+  <owl:Ontology rdf:about="https://example.org/studentwell/survey">
+    <rdfs:label xml:lang="en">StudentWell survey vocabulary</rdfs:label>
+    <owl:versionInfo>1.0 draft</owl:versionInfo>
+    <rdfs:comment>Project-defined grouping of the spring-2022 codebook. Development namespace. This vocabulary contains no survey response records and makes no diagnosis or service-effectiveness assertions.</rdfs:comment>
+    <rdfs:seeAlso rdf:resource="https://doi.org/10.5281/zenodo.19492338" />
+  </owl:Ontology>
+  <owl:Class rdf:about="https://example.org/studentwell/survey#SurveyVariable">
+    <rdfs:label xml:lang="en">SurveyVariable</rdfs:label>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell/survey#ProjectTrack">
+    <rdfs:label xml:lang="en">ProjectTrack</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell/survey#SourceConstruct">
+    <rdfs:label xml:lang="en">SourceConstruct</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept" />
+  </owl:Class>
+  <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept" />
+  <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#ConceptScheme" />
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel" />
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition" />
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#scopeNote" />
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#notation" />
+  <owl:ObjectProperty rdf:about="http://www.w3.org/2004/02/skos/core#inScheme" />
+  <owl:ObjectProperty rdf:about="http://www.w3.org/2004/02/skos/core#broader" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#sourceField" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#responseOptions" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#codebookRow" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#neo4jId" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#searchKeyword" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#mappingBasis" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#reviewedTopic" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#studentExpression" />
+  <owl:AnnotationProperty rdf:about="https://example.org/studentwell/survey#demoRoute" />
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell/survey#inTrack">
+    <rdfs:label xml:lang="en">inTrack</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:range rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell/survey#sourceConstruct">
+    <rdfs:label xml:lang="en">sourceConstruct</rdfs:label>
+    <rdfs:domain rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:range rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+  </owl:ObjectProperty>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#Vocabulary">
+    <rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme" />
+    <rdfs:label xml:lang="en">StudentWell survey concepts</rdfs:label>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+    <rdfs:label xml:lang="en">Academic experience and direction</rdfs:label>
+    <skos:prefLabel>Academic experience and direction</skos:prefLabel>
+    <skos:definition>Study burden, engagement, motivation, competence, career choice and identity.</skos:definition>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+    <sv:neo4jId>studentwell-track:academic</sv:neo4jId>
+    <skos:scopeNote>Draft project navigation category. Not a validated scale or student classification.</skos:scopeNote>
+    <sv:searchKeyword>study stress</sv:searchKeyword>
+    <sv:searchKeyword>academic motivation</sv:searchKeyword>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#track-studentwell-track%3Asocial">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+    <rdfs:label xml:lang="en">Social connection</rdfs:label>
+    <skos:prefLabel>Social connection</skos:prefLabel>
+    <skos:definition>Belonging and loneliness; retain their distinct source constructs.</skos:definition>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+    <sv:neo4jId>studentwell-track:social</sv:neo4jId>
+    <skos:scopeNote>Draft project navigation category. Not a validated scale or student classification.</skos:scopeNote>
+    <sv:searchKeyword>belonging</sv:searchKeyword>
+    <sv:searchKeyword>loneliness</sv:searchKeyword>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#track-studentwell-track%3Alearning">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+    <rdfs:label xml:lang="en">Learning practices and environment</rdfs:label>
+    <skos:prefLabel>Learning practices and environment</skos:prefLabel>
+    <skos:definition>Study routines, self-regulation, autonomy, learning environment and study crafting.</skos:definition>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+    <sv:neo4jId>studentwell-track:learning</sv:neo4jId>
+    <skos:scopeNote>Draft project navigation category. Not a validated scale or student classification.</skos:scopeNote>
+    <sv:searchKeyword>time management</sv:searchKeyword>
+    <sv:searchKeyword>study skills</sv:searchKeyword>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+    <rdfs:label xml:lang="en">Emotional experience and coping</rdfs:label>
+    <skos:prefLabel>Emotional experience and coping</skos:prefLabel>
+    <skos:definition>Emotional/cognitive experiences, positive affect, resilience and flexibility.</skos:definition>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+    <sv:neo4jId>studentwell-track:emotional</sv:neo4jId>
+    <skos:scopeNote>Draft project navigation category. Not a validated scale or student classification.</skos:scopeNote>
+    <sv:searchKeyword>coping</sv:searchKeyword>
+    <sv:searchKeyword>resilience</sv:searchKeyword>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#track-studentwell-track%3Afinancial">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+    <rdfs:label xml:lang="en">Financial circumstances</rdfs:label>
+    <skos:prefLabel>Financial circumstances</skos:prefLabel>
+    <skos:definition>Reported pandemic-related changes in finances and employment income.</skos:definition>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+    <sv:neo4jId>studentwell-track:financial</sv:neo4jId>
+    <skos:scopeNote>Draft project navigation category. Not a validated scale or student classification.</skos:scopeNote>
+    <sv:searchKeyword>financial strain</sv:searchKeyword>
+    <sv:searchKeyword>income</sv:searchKeyword>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#track-studentwell-track%3Asupport">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+    <rdfs:label xml:lang="en">Support services and access</rdfs:label>
+    <skos:prefLabel>Support services and access</skos:prefLabel>
+    <skos:definition>Reported service use, unmet support, non-use and perceived helpfulness.</skos:definition>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+    <sv:neo4jId>studentwell-track:support</sv:neo4jId>
+    <skos:scopeNote>Draft project navigation category. Not a validated scale or student classification.</skos:scopeNote>
+    <sv:searchKeyword>service use</sv:searchKeyword>
+    <sv:searchKeyword>support needs</sv:searchKeyword>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#track-studentwell-track%3Acontext">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+    <rdfs:label xml:lang="en">Background and study context</rdfs:label>
+    <skos:prefLabel>Background and study context</skos:prefLabel>
+    <skos:definition>Demographic, household and study-context variables; not wellbeing symptoms.</skos:definition>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+    <sv:neo4jId>studentwell-track:context</sv:neo4jId>
+    <skos:scopeNote>Draft project navigation category. Not a validated scale or student classification.</skos:scopeNote>
+    <sv:searchKeyword>background</sv:searchKeyword>
+    <sv:searchKeyword>study context</sv:searchKeyword>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#track-studentwell-track%3Ametadata">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#ProjectTrack" />
+    <rdfs:label xml:lang="en">Survey administration</rdfs:label>
+    <skos:prefLabel>Survey administration</skos:prefLabel>
+    <skos:definition>Response duration and source-provided timing indicators; not student needs.</skos:definition>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+    <sv:neo4jId>studentwell-track:metadata</sv:neo4jId>
+    <skos:scopeNote>Draft project navigation category. Not a validated scale or student classification.</skos:scopeNote>
+    <sv:searchKeyword>survey timing</sv:searchKeyword>
+    <sv:searchKeyword>data quality</sv:searchKeyword>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-administration">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Survey administration</rdfs:label>
+    <skos:prefLabel>Survey administration</skos:prefLabel>
+    <skos:notation>administration</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.auto">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Autonomy</rdfs:label>
+    <skos:prefLabel>Autonomy</skos:prefLabel>
+    <skos:notation>as.auto</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.cocc">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Turnover intent</rdfs:label>
+    <skos:prefLabel>Turnover intent</skos:prefLabel>
+    <skos:notation>as.cocc</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.comp">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Competence</rdfs:label>
+    <skos:prefLabel>Competence</skos:prefLabel>
+    <skos:notation>as.comp</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.cq">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Current challenges</rdfs:label>
+    <skos:prefLabel>Current challenges</skos:prefLabel>
+    <skos:notation>as.cq</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.dl">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Digital teaching and learning</rdfs:label>
+    <skos:prefLabel>Digital teaching and learning</skos:prefLabel>
+    <skos:notation>as.dl</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.eci">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Emotional and cognitive impairment</rdfs:label>
+    <skos:prefLabel>Emotional and cognitive impairment</skos:prefLabel>
+    <skos:notation>as.eci</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.financ">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Financial situation</rdfs:label>
+    <skos:prefLabel>Financial situation</skos:prefLabel>
+    <skos:notation>as.financ</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.ident">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Idendity development</rdfs:label>
+    <skos:prefLabel>Idendity development</skos:prefLabel>
+    <skos:notation>as.ident</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.lm">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Learning motivation</rdfs:label>
+    <skos:prefLabel>Learning motivation</skos:prefLabel>
+    <skos:notation>as.lm</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.lone">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Loneliness</rdfs:label>
+    <skos:prefLabel>Loneliness</skos:prefLabel>
+    <skos:notation>as.lone</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.meta">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Metacognition</rdfs:label>
+    <skos:prefLabel>Metacognition</skos:prefLabel>
+    <skos:notation>as.meta</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.pa">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Positive affect</rdfs:label>
+    <skos:prefLabel>Positive affect</skos:prefLabel>
+    <skos:notation>as.pa</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.pers">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Persistence</rdfs:label>
+    <skos:prefLabel>Persistence</skos:prefLabel>
+    <skos:notation>as.pers</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.procras">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Procrastination</rdfs:label>
+    <skos:prefLabel>Procrastination</skos:prefLabel>
+    <skos:notation>as.procras</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.sr">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Social relatedness</rdfs:label>
+    <skos:prefLabel>Social relatedness</skos:prefLabel>
+    <skos:notation>as.sr</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-as.time">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Time management</rdfs:label>
+    <skos:prefLabel>Time management</skos:prefLabel>
+    <skos:notation>as.time</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-background">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Background</rdfs:label>
+    <skos:prefLabel>Background</skos:prefLabel>
+    <skos:notation>background</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-burnout">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">School burnout and workaholism</rdfs:label>
+    <skos:prefLabel>School burnout and workaholism</skos:prefLabel>
+    <skos:notation>burnout</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-crafting">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Study crafting</rdfs:label>
+    <skos:prefLabel>Study crafting</skos:prefLabel>
+    <skos:notation>crafting</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-flex">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Flexibility</rdfs:label>
+    <skos:prefLabel>Flexibility</skos:prefLabel>
+    <skos:notation>flex</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-into">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Schoolwork engagement</rdfs:label>
+    <skos:prefLabel>Schoolwork engagement</skos:prefLabel>
+    <skos:notation>into</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-palvelu">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Service</rdfs:label>
+    <skos:prefLabel>Service</skos:prefLabel>
+    <skos:notation>palvelu</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-palveluhyo">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Usefulness of the service</rdfs:label>
+    <skos:prefLabel>Usefulness of the service</skos:prefLabel>
+    <skos:notation>palveluhyo</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-purku">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Lifting COVID-19 restrictions</rdfs:label>
+    <skos:prefLabel>Lifting COVID-19 restrictions</skos:prefLabel>
+    <skos:notation>purku</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#construct-resil">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SourceConstruct" />
+    <rdfs:label xml:lang="en">Resilience</rdfs:label>
+    <skos:prefLabel>Resilience</skos:prefLabel>
+    <skos:notation>resil</skos:notation>
+    <skos:inScheme rdf:resource="https://example.org/studentwell/survey#Vocabulary" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I feel overwhelmed by my studies. E</rdfs:label>
+    <sv:sourceField>burnout_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_1</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>22</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Study overload</sv:reviewedTopic>
+    <sv:demoRoute>Mental health support</sv:demoRoute>
+    <sv:studentExpression>swamped with school</sv:studentExpression>
+    <sv:studentExpression>drowning in schoolwork</sv:studentExpression>
+    <sv:studentExpression>my studies are too much</sv:studentExpression>
+    <sv:studentExpression>overloaded with schoolwork</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I feel a lack of motivation in my studies and often think of giving up. C</rdfs:label>
+    <sv:sourceField>burnout_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_2</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>23</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Low study motivation</sv:reviewedTopic>
+    <sv:demoRoute>clarify</sv:demoRoute>
+    <sv:studentExpression>losing motivation to study</sv:studentExpression>
+    <sv:studentExpression>lack of motivation in my studies</sv:studentExpression>
+    <sv:studentExpression>no motivation to study</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. I often have feelings of inadequacy in my studies. I</rdfs:label>
+    <sv:sourceField>burnout_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_3</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>24</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Academic self-doubt</sv:reviewedTopic>
+    <sv:demoRoute>clarify</sv:demoRoute>
+    <sv:studentExpression>i feel inadequate in my studies</sv:studentExpression>
+    <sv:studentExpression>i feel like i am not good enough at school</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">4. I often sleep badly because of matters related to my studies. E</rdfs:label>
+    <sv:sourceField>burnout_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_4</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>25</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Sleep disrupted by study concerns</sv:reviewedTopic>
+    <sv:demoRoute>Mental health support</sv:demoRoute>
+    <sv:studentExpression>schoolwork keeps me up at night</sv:studentExpression>
+    <sv:studentExpression>i sleep badly because of my studies</sv:studentExpression>
+    <sv:studentExpression>i can't sleep because of school stress</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">5. I feel that I am losing interest in my studies. C</rdfs:label>
+    <sv:sourceField>burnout_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_5</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>26</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Loss of interest in studying</sv:reviewedTopic>
+    <sv:demoRoute>clarify</sv:demoRoute>
+    <sv:studentExpression>losing interest in my studies</sv:studentExpression>
+    <sv:studentExpression>lost interest in studying</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">6. I’m continually wondering whether my studies have any meaning. C</rdfs:label>
+    <sv:sourceField>burnout_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_6</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>27</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Doubts about the meaning of studying</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">7. I feel I have less and less to give at my studies. I</rdfs:label>
+    <sv:sourceField>burnout_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_7</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>28</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_8">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">8. I brood over matters related to my studies a lot during my free time. E</rdfs:label>
+    <sv:sourceField>burnout_8</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_8</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>29</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Persistent worry about studies</sv:reviewedTopic>
+    <sv:demoRoute>Mental health support</sv:demoRoute>
+    <sv:studentExpression>i can't stop thinking about schoolwork</sv:studentExpression>
+    <sv:studentExpression>i worry about school during my free time</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_9">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">9. I used to have higher expectations of my studies than I do now. I</rdfs:label>
+    <sv:sourceField>burnout_9</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_9</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>30</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_10">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">10. The pressure of my studies causes me problems in my close relationships with others. E</rdfs:label>
+    <sv:sourceField>burnout_10</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_10</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>31</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Academic pressure affecting relationships</sv:reviewedTopic>
+    <sv:demoRoute>Mental health support</sv:demoRoute>
+    <sv:studentExpression>school pressure is affecting my relationships</sv:studentExpression>
+    <sv:studentExpression>the pressure of my studies causes me problems in my close relationships</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_11">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">11. I'm always in a hurry and I do many things at the same time.</rdfs:label>
+    <sv:sourceField>burnout_11</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_11</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>32</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Feeling rushed and multitasking</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_12">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">12. I feel guilty if I'm not working with something</rdfs:label>
+    <sv:sourceField>burnout_12</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_12</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>33</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+    <sv:reviewedTopic>Guilt when not working</sv:reviewedTopic>
+    <sv:demoRoute>Mental health support</sv:demoRoute>
+    <sv:studentExpression>i feel guilty when i take a break from studying</sv:studentExpression>
+    <sv:studentExpression>i feel guilty when i'm not working on schoolwork</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-burnout_13">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">13. I often study even when all my study mates are done.</rdfs:label>
+    <sv:sourceField>burnout_13</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:burnout_13</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>34</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-burnout" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. When I’m studying, I feel that I’m bursting with energy.</rdfs:label>
+    <sv:sourceField>into_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_1</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>36</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I find my studies full of meaning and purpose.</rdfs:label>
+    <sv:sourceField>into_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_2</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>37</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. Time flies when I am studying</rdfs:label>
+    <sv:sourceField>into_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_3</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>38</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">4. I feel strong and vigorous when I’m studying</rdfs:label>
+    <sv:sourceField>into_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_4</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>39</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">5. I am enthusiastic about my studies</rdfs:label>
+    <sv:sourceField>into_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_5</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>40</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">6. When I am studying, I forget everything else around me.</rdfs:label>
+    <sv:sourceField>into_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_6</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>41</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">7. My study inspires me.</rdfs:label>
+    <sv:sourceField>into_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_7</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>42</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_8">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">8. When I get up in the morning, I feel like studying</rdfs:label>
+    <sv:sourceField>into_8</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_8</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>43</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-into_9">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">9. I get carried away when I am studying</rdfs:label>
+    <sv:sourceField>into_9</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:into_9</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>44</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-into" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eci_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I find it difficult to maintain my concentration for a long time.</rdfs:label>
+    <sv:sourceField>as.eci_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eci_1</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>46</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.eci" />
+    <sv:reviewedTopic>Difficulty sustaining attention</sv:reviewedTopic>
+    <sv:demoRoute>clarify</sv:demoRoute>
+    <sv:studentExpression>i can't focus for long</sv:studentExpression>
+    <sv:studentExpression>it is hard to stay focused</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eci_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I have to make an effort to think clearly.</rdfs:label>
+    <sv:sourceField>as.eci_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eci_2</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>47</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.eci" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eci_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. I am forgetful and absent-minded.</rdfs:label>
+    <sv:sourceField>as.eci_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eci_3</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>48</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.eci" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eci_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">4. I find it difficult to concentrate.</rdfs:label>
+    <sv:sourceField>as.eci_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eci_4</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>49</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.eci" />
+    <sv:reviewedTopic>Difficulty concentrating</sv:reviewedTopic>
+    <sv:demoRoute>clarify</sv:demoRoute>
+    <sv:studentExpression>i can't concentrate</sv:studentExpression>
+    <sv:studentExpression>i find it difficult to concentrate</sv:studentExpression>
+    <sv:studentExpression>trouble concentrating</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eci_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">5. I make mistakes because my mind is elsewhere.</rdfs:label>
+    <sv:sourceField>as.eci_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eci_5</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>50</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.eci" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eci_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">6. I feel unable to control my emotions.</rdfs:label>
+    <sv:sourceField>as.eci_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eci_6</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>51</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.eci" />
+    <sv:reviewedTopic>Difficulty managing emotions</sv:reviewedTopic>
+    <sv:demoRoute>Mental health support</sv:demoRoute>
+    <sv:studentExpression>i feel unable to control my emotions</sv:studentExpression>
+    <sv:studentExpression>i have trouble managing my emotions</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eci_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">7. I become irritated when things do not go the way I want.</rdfs:label>
+    <sv:sourceField>as.eci_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eci_7</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>52</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.eci" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eci_8">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">8. I feel upset or sad without knowing why.</rdfs:label>
+    <sv:sourceField>as.eci_8</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eci_8</sv:neo4jId>
+    <sv:responseOptions>1. Completely disagree, 6. Completely agree</sv:responseOptions>
+    <sv:codebookRow>53</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.eci" />
+    <sv:reviewedTopic>Sadness without a clear cause</sv:reviewedTopic>
+    <sv:demoRoute>Mental health support</sv:demoRoute>
+    <sv:studentExpression>i feel upset or sad without knowing why</sv:studentExpression>
+    <sv:studentExpression>i feel sad for no reason</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.cq_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. to plan my day</rdfs:label>
+    <sv:sourceField>as.cq_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.cq_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>55</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.cq" />
+    <sv:reviewedTopic>Difficulty planning the day</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.cq_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. that I need to handle so much else.</rdfs:label>
+    <sv:sourceField>as.cq_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.cq_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>56</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.cq" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.cq_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. that I have technical limitations (e.g., slow internet, lack of appropriate devices for work, ...).</rdfs:label>
+    <sv:sourceField>as.cq_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.cq_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>57</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.cq" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.cq_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">4. that I do not have a workspace where I can work without any interruptions.</rdfs:label>
+    <sv:sourceField>as.cq_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.cq_4</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>58</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.cq" />
+    <sv:reviewedTopic>Lack of a quiet study space</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.cq_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">5. that so many things distract me.</rdfs:label>
+    <sv:sourceField>as.cq_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.cq_5</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>59</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.cq" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.dl_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I am able to work well with the forms of digital teaching and learning currently being used.</rdfs:label>
+    <sv:sourceField>as.dl_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.dl_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>61</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.dl" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.dl_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. Most of my instructors are familiar with digital teaching.</rdfs:label>
+    <sv:sourceField>as.dl_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.dl_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>62</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.dl" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.dl_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. I feel well-supported by my course instructors in the current situation.</rdfs:label>
+    <sv:sourceField>as.dl_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.dl_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>63</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.dl" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.dl_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">4. Most of my course instructors keep in regular contact with their students.</rdfs:label>
+    <sv:sourceField>as.dl_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.dl_4</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>64</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.dl" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.pa_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I feel good</rdfs:label>
+    <sv:sourceField>as.pa_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.pa_1</sv:neo4jId>
+    <sv:responseOptions>1. Very often
+2. Often
+3. Sometimes
+4. Almost never
+5. Never</sv:responseOptions>
+    <sv:codebookRow>66</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.pa" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.pa_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I feel content</rdfs:label>
+    <sv:sourceField>as.pa_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.pa_2</sv:neo4jId>
+    <sv:responseOptions>1. Very often
+2. Often
+3. Sometimes
+4. Almost never
+5. Never</sv:responseOptions>
+    <sv:codebookRow>67</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.pa" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.pa_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. Even though things are tough right now, I think everything will be okay.</rdfs:label>
+    <sv:sourceField>as.pa_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.pa_3</sv:neo4jId>
+    <sv:responseOptions>1. Very often
+2. Often
+3. Sometimes
+4. Almost never
+5. Never</sv:responseOptions>
+    <sv:codebookRow>68</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.pa" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.pa_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">4. I feel unsafe because of the global political situation.</rdfs:label>
+    <sv:sourceField>as.pa_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.pa_4</sv:neo4jId>
+    <sv:responseOptions>1. Very often
+2. Often
+3. Sometimes
+4. Almost never
+5. Never</sv:responseOptions>
+    <sv:codebookRow>69</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.pa" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lm_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. doing work for university is really fun.</rdfs:label>
+    <sv:sourceField>as.lm_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lm_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>71</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lm" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lm_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I really enjoy studying and working for university</rdfs:label>
+    <sv:sourceField>as.lm_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lm_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>72</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lm" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lm_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. I find studying for university really exciting.</rdfs:label>
+    <sv:sourceField>as.lm_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lm_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>73</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lm" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.comp_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I am dealing well with the demands of my studies.</rdfs:label>
+    <sv:sourceField>as.comp_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.comp_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>75</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.comp" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.comp_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I have no doubts about whether I am capable of doing well in my studies.</rdfs:label>
+    <sv:sourceField>as.comp_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.comp_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>76</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.comp" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.comp_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. I am managing to make progress in studying for university.</rdfs:label>
+    <sv:sourceField>as.comp_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.comp_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>77</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.comp" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.auto_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I can define my own areas of focus in my studies</rdfs:label>
+    <sv:sourceField>as.auto_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.auto_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>79</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.auto" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.auto_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I can perform tasks in the way that best suits me.</rdfs:label>
+    <sv:sourceField>as.auto_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.auto_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>80</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.auto" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.sr_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel a sense of belonging with my fellow students.</rdfs:label>
+    <sv:sourceField>as.sr_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.sr_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>82</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.sr" />
+    <sv:reviewedTopic>Belonging with peers</sv:reviewedTopic>
+    <sv:demoRoute>Social isolation</sv:demoRoute>
+    <sv:studentExpression>i don't feel like i belong with my classmates</sv:studentExpression>
+    <sv:studentExpression>i don't feel like i fit in at university</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.sr_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel that my fellow students support me.</rdfs:label>
+    <sv:sourceField>as.sr_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.sr_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>83</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.sr" />
+    <sv:reviewedTopic>Support from fellow students</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.sr_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel a sense of belonging with the students in my year group and study programme.</rdfs:label>
+    <sv:sourceField>as.sr_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.sr_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>84</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.sr" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.sr_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel a sense of belonging to my study programme.</rdfs:label>
+    <sv:sourceField>as.sr_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.sr_4</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>85</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.sr" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.sr_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel a sense of belonging to my faculty.</rdfs:label>
+    <sv:sourceField>as.sr_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.sr_5</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>86</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.sr" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.sr_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel a sense of belonging to my university.</rdfs:label>
+    <sv:sourceField>as.sr_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.sr_6</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>87</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.sr" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.sr_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel a sense of belonging with the people who are important to me (e.g., friends and family).</rdfs:label>
+    <sv:sourceField>as.sr_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.sr_7</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>88</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.sr" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">How often do you feel that you have no friends?</rdfs:label>
+    <sv:sourceField>as.lone_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_1</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>90</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+    <sv:reviewedTopic>Lack of friendships</sv:reviewedTopic>
+    <sv:demoRoute>Social isolation</sv:demoRoute>
+    <sv:studentExpression>i have no friends</sv:studentExpression>
+    <sv:studentExpression>i have no friends at school</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">How often do you feel left out?</rdfs:label>
+    <sv:sourceField>as.lone_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_2</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>91</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+    <sv:reviewedTopic>Feeling left out</sv:reviewedTopic>
+    <sv:demoRoute>Social isolation</sv:demoRoute>
+    <sv:studentExpression>i feel left out</sv:studentExpression>
+    <sv:studentExpression>i feel left out by my classmates</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">How often do you feel isolated from others?</rdfs:label>
+    <sv:sourceField>as.lone_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_3</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>92</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel that I am part of a group of friends.</rdfs:label>
+    <sv:sourceField>as.lone_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_4</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>93</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I have a lot in common with the people around me.</rdfs:label>
+    <sv:sourceField>as.lone_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_5</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>94</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I can find companionship when I want it.</rdfs:label>
+    <sv:sourceField>as.lone_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_6</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>95</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+    <sv:reviewedTopic>Access to companionship</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">There are people I feel very close to.</rdfs:label>
+    <sv:sourceField>as.lone_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_7</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>96</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_8">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">My relationships are superficial.</rdfs:label>
+    <sv:sourceField>as.lone_8</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_8</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>97</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_9">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">No one really knows me well.</rdfs:label>
+    <sv:sourceField>as.lone_9</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_9</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>98</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+    <sv:reviewedTopic>Feeling unknown by others</sv:reviewedTopic>
+    <sv:demoRoute>Social isolation</sv:demoRoute>
+    <sv:studentExpression>no one really knows me well</sv:studentExpression>
+    <sv:studentExpression>i feel like nobody knows me</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_10">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">There are people who truly understand me.</rdfs:label>
+    <sv:sourceField>as.lone_10</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_10</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>99</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_11">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">There are people I can talk to about my concerns.</rdfs:label>
+    <sv:sourceField>as.lone_11</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_11</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>100</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+    <sv:reviewedTopic>Someone to talk to</sv:reviewedTopic>
+    <sv:demoRoute>Social isolation</sv:demoRoute>
+    <sv:studentExpression>i have no one to talk to</sv:studentExpression>
+    <sv:studentExpression>i have nobody to talk to about my concerns</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lone_12">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I feel lonely.</rdfs:label>
+    <sv:sourceField>as.lone_12</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lone_12</sv:neo4jId>
+    <sv:responseOptions>Very rarely or never
+Fairly rarely
+Occasionally
+Fairly often
+Very often or always</sv:responseOptions>
+    <sv:codebookRow>101</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asocial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.lone" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.time_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I make a plan for everything I need to do.</rdfs:label>
+    <sv:sourceField>as.time_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.time_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>103</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.time" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.time_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I reserve specific times for studying each day.</rdfs:label>
+    <sv:sourceField>as.time_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.time_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>104</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.time" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.time_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. I consider what exactly I need to do.</rdfs:label>
+    <sv:sourceField>as.time_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.time_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>105</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.time" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.time_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">4. I plan what I want to accomplish in each learning session.</rdfs:label>
+    <sv:sourceField>as.time_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.time_4</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>106</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.time" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.time_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">5. I achieve a good work-life balance.</rdfs:label>
+    <sv:sourceField>as.time_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.time_5</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>107</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.time" />
+    <sv:reviewedTopic>Work-life balance</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.meta_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I try to motivate myself (e.g., through rewards for each completed task).</rdfs:label>
+    <sv:sourceField>as.meta_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.meta_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>109</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.meta" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.meta_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I use different learning and working strategies.</rdfs:label>
+    <sv:sourceField>as.meta_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.meta_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>110</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.meta" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.meta_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. When I succeed at a difficult task, I reflect on which strategies were and were not useful.</rdfs:label>
+    <sv:sourceField>as.meta_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.meta_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>111</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.meta" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.meta_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">4. I seek out feedback when I need it.</rdfs:label>
+    <sv:sourceField>as.meta_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.meta_4</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>112</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.meta" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.procras_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. I postpone tasks until the last minute.</rdfs:label>
+    <sv:sourceField>as.procras_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.procras_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>114</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.procras" />
+    <sv:reviewedTopic>Procrastination</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.procras_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. I often do not manage to start a task when I set out to so.</rdfs:label>
+    <sv:sourceField>as.procras_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.procras_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>115</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.procras" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.procras_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. I only start working on a task when I really need to</rdfs:label>
+    <sv:sourceField>as.procras_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.procras_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>116</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.procras" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.pers1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">When I start a study task, I finish it.</rdfs:label>
+    <sv:sourceField>as.pers1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.pers1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>118</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.pers" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.pers2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">When I make plans to study, I stick to them.</rdfs:label>
+    <sv:sourceField>as.pers2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.pers2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>119</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.pers" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.pers3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">When I make a study plan, I stick to it.</rdfs:label>
+    <sv:sourceField>as.pers3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.pers3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>120</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.pers" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.cocc_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">1. Another career choice might be more satisfying to me, and more in line with my goals.</rdfs:label>
+    <sv:sourceField>as.cocc_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.cocc_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>122</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.cocc" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.cocc_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">2. If I had been completely free to choose my field of study, I would not have chosen my current study program.</rdfs:label>
+    <sv:sourceField>as.cocc_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.cocc_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>123</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.cocc" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.cocc_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">3. I currently consider my career choice to be absolutely right.</rdfs:label>
+    <sv:sourceField>as.cocc_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.cocc_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhat agree
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>124</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.cocc" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I have decided on a direction for my life that I intend to follow.</rdfs:label>
+    <sv:sourceField>as.ident_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_1</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>126</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I actively weigh different directions that I could pursue in my life.</rdfs:label>
+    <sv:sourceField>as.ident_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_2</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>127</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I am uncertain about what I truly want to achieve in my life.</rdfs:label>
+    <sv:sourceField>as.ident_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_3</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>128</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">My plans for the future give me confidence.</rdfs:label>
+    <sv:sourceField>as.ident_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_4</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>129</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I actively think about the future goals I am working towards.</rdfs:label>
+    <sv:sourceField>as.ident_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_5</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>130</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I know which direction I am heading in my life.</rdfs:label>
+    <sv:sourceField>as.ident_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_6</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>131</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I consider different future goals that might suit me.</rdfs:label>
+    <sv:sourceField>as.ident_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_7</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>132</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_8">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I worry about what I want from life.</rdfs:label>
+    <sv:sourceField>as.ident_8</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_8</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>133</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_9">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">My plans for the future make me feel confident.</rdfs:label>
+    <sv:sourceField>as.ident_9</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_9</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>134</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_10">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I actively reflect on my future goals and how to achieve them.</rdfs:label>
+    <sv:sourceField>as.ident_10</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_10</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>135</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_11">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I am still searching for a direction in my life.</rdfs:label>
+    <sv:sourceField>as.ident_11</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_11</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>136</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.ident_12">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I reflect on the plans I have already made for the future.</rdfs:label>
+    <sv:sourceField>as.ident_12</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.ident_12</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>137</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aacademic" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.ident" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.financ_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">The COVID-19 pandemic has negatively affected my financial situation.</rdfs:label>
+    <sv:sourceField>as.financ_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.financ_1</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>139</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Afinancial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.financ" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.financ_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I have lost employment income because of the COVID-19 pandemic.</rdfs:label>
+    <sv:sourceField>as.financ_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.financ_2</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>140</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Afinancial" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-as.financ" />
+    <sv:reviewedTopic>Loss of employment income</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I ask my fellow students for advice.</rdfs:label>
+    <sv:sourceField>crafting_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_1</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>142</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I try to develop my study skills.</rdfs:label>
+    <sv:sourceField>crafting_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_2</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>143</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I view periods with a lighter study workload as opportunities to start new projects.</rdfs:label>
+    <sv:sourceField>crafting_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_3</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>144</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I try to learn new things while studying.</rdfs:label>
+    <sv:sourceField>crafting_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_4</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>145</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I try to avoid emotionally demanding situations in my studies.</rdfs:label>
+    <sv:sourceField>crafting_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_5</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>146</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I regularly take on additional tasks, even if they do not contribute to my course performance.</rdfs:label>
+    <sv:sourceField>crafting_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_6</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>147</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I try to ensure that I use my study skills to the best of my ability.</rdfs:label>
+    <sv:sourceField>crafting_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_7</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>148</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_8">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I ask others for feedback on my performance in my studies.</rdfs:label>
+    <sv:sourceField>crafting_8</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_8</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>149</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_9">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I actively volunteer to participate in interesting projects.</rdfs:label>
+    <sv:sourceField>crafting_9</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_9</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>150</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_10">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I try to avoid mentally demanding situations in my studies.</rdfs:label>
+    <sv:sourceField>crafting_10</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_10</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>151</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_11">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I organize my studies so that I do not have to concentrate for too long at a time.</rdfs:label>
+    <sv:sourceField>crafting_11</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_11</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>152</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_12">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I look to my teacher for inspiration.</rdfs:label>
+    <sv:sourceField>crafting_12</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_12</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>153</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_13">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I improve study processes or practices to make my studies easier.</rdfs:label>
+    <sv:sourceField>crafting_13</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_13</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>154</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_14">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I look for ways to study more efficiently.</rdfs:label>
+    <sv:sourceField>crafting_14</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_14</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>155</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-crafting_15">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I change study processes or practices that delay my studies.</rdfs:label>
+    <sv:sourceField>crafting_15</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:crafting_15</sv:neo4jId>
+    <sv:responseOptions>Never
+Sometimes
+Regularly
+Often
+Very often</sv:responseOptions>
+    <sv:codebookRow>156</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Alearning" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-crafting" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-resil_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I tend to bounce back quickly after hard times.</rdfs:label>
+    <sv:sourceField>resil_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:resil_1</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhere in between
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>158</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-resil" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-resil_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I have a hard time making it through stressful events.</rdfs:label>
+    <sv:sourceField>resil_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:resil_2</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhere in between
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>159</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-resil" />
+    <sv:reviewedTopic>Difficulty coping with stressful events</sv:reviewedTopic>
+    <sv:demoRoute>Mental health support</sv:demoRoute>
+    <sv:studentExpression>i have a hard time making it through stressful events</sv:studentExpression>
+    <sv:studentExpression>i am struggling to cope with a stressful event</sv:studentExpression>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-resil_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">It does not take me long to recover from stressful situations.</rdfs:label>
+    <sv:sourceField>resil_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:resil_3</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhere in between
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>160</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-resil" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-resil_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">When something bad happens, it is difficult for me to move forward with my life.</rdfs:label>
+    <sv:sourceField>resil_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:resil_4</sv:neo4jId>
+    <sv:responseOptions>Strongly disagree
+Disagree
+Somewhere in between
+Agree
+Strongly agree</sv:responseOptions>
+    <sv:codebookRow>161</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-resil" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-flex_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I am able to study effectively regardless of my personal concerns.</rdfs:label>
+    <sv:sourceField>flex_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:flex_1</sv:neo4jId>
+    <sv:responseOptions>1. Never, 7. Always</sv:responseOptions>
+    <sv:codebookRow>163</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-flex" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-flex_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I can acknowledge the mistakes I make in my studies and still succeed.</rdfs:label>
+    <sv:sourceField>flex_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:flex_2</sv:neo4jId>
+    <sv:responseOptions>1. Never, 7. Always</sv:responseOptions>
+    <sv:codebookRow>164</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-flex" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-flex_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I am able to study effectively even when I feel nervous about something.</rdfs:label>
+    <sv:sourceField>flex_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:flex_3</sv:neo4jId>
+    <sv:responseOptions>1. Never, 7. Always</sv:responseOptions>
+    <sv:codebookRow>165</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-flex" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-flex_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">My worries do not prevent me from succeeding.</rdfs:label>
+    <sv:sourceField>flex_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:flex_4</sv:neo4jId>
+    <sv:responseOptions>1. Never, 7. Always</sv:responseOptions>
+    <sv:codebookRow>166</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-flex" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-flex_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I am able to perform as required in my studies regardless of how I feel.</rdfs:label>
+    <sv:sourceField>flex_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:flex_5</sv:neo4jId>
+    <sv:responseOptions>1. Never, 7. Always</sv:responseOptions>
+    <sv:codebookRow>167</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-flex" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-flex_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I am able to study effectively even when I doubt myself.</rdfs:label>
+    <sv:sourceField>flex_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:flex_6</sv:neo4jId>
+    <sv:responseOptions>1. Never, 7. Always</sv:responseOptions>
+    <sv:codebookRow>168</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-flex" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-flex_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">My thoughts and feelings do not prevent me from studying.</rdfs:label>
+    <sv:sourceField>flex_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:flex_7</sv:neo4jId>
+    <sv:responseOptions>1. Never, 7. Always</sv:responseOptions>
+    <sv:codebookRow>169</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Aemotional" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-flex" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palvelu_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Mental health services provided by the Finnish Student Health Service (FSHS)</rdfs:label>
+    <sv:sourceField>palvelu_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palvelu_1</sv:neo4jId>
+    <sv:responseOptions>1 yes, 0 no</sv:responseOptions>
+    <sv:codebookRow>171</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palvelu" />
+    <sv:reviewedTopic>Reported use of mental health services</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palvelu_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Study psychologist services</rdfs:label>
+    <sv:sourceField>palvelu_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palvelu_2</sv:neo4jId>
+    <sv:responseOptions>1 yes, 0 no</sv:responseOptions>
+    <sv:codebookRow>172</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palvelu" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palvelu_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Academic advising</rdfs:label>
+    <sv:sourceField>palvelu_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palvelu_3</sv:neo4jId>
+    <sv:responseOptions>1 yes, 0 no</sv:responseOptions>
+    <sv:codebookRow>173</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palvelu" />
+    <sv:reviewedTopic>Reported use of academic advising</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palvelu_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Digital support services (e.g., Sekasin Chat or Nyyti), please specify</rdfs:label>
+    <sv:sourceField>palvelu_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palvelu_4</sv:neo4jId>
+    <sv:responseOptions>1 yes, 0 no</sv:responseOptions>
+    <sv:codebookRow>174</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palvelu" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palvelu_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Other services, please specify</rdfs:label>
+    <sv:sourceField>palvelu_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palvelu_5</sv:neo4jId>
+    <sv:responseOptions>1 yes, 0 no</sv:responseOptions>
+    <sv:codebookRow>175</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palvelu" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palvelu_6">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I have not received the support I needed.</rdfs:label>
+    <sv:sourceField>palvelu_6</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palvelu_6</sv:neo4jId>
+    <sv:responseOptions>1 yes, 0 no</sv:responseOptions>
+    <sv:codebookRow>176</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palvelu" />
+    <sv:reviewedTopic>Unmet support need</sv:reviewedTopic>
+    <sv:demoRoute>Survey context only</sv:demoRoute>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palvelu_7">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">I have not used any services.</rdfs:label>
+    <sv:sourceField>palvelu_7</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palvelu_7</sv:neo4jId>
+    <sv:responseOptions>1 yes, 0 no</sv:responseOptions>
+    <sv:codebookRow>177</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palvelu" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palveluhyo_1">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Mental health services provided by the Finnish Student Health Service (FSHS)</rdfs:label>
+    <sv:sourceField>palveluhyo_1</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palveluhyo_1</sv:neo4jId>
+    <sv:responseOptions>1. not at all, 5. very helpful</sv:responseOptions>
+    <sv:codebookRow>179</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palveluhyo" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palveluhyo_2">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Study psychologist services</rdfs:label>
+    <sv:sourceField>palveluhyo_2</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palveluhyo_2</sv:neo4jId>
+    <sv:responseOptions>1. not at all, 5. very helpful</sv:responseOptions>
+    <sv:codebookRow>180</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palveluhyo" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palveluhyo_3">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Academic advising</rdfs:label>
+    <sv:sourceField>palveluhyo_3</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palveluhyo_3</sv:neo4jId>
+    <sv:responseOptions>1. not at all, 5. very helpful</sv:responseOptions>
+    <sv:codebookRow>181</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palveluhyo" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palveluhyo_4">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Digital support services (e.g., Sekasin Chat or Nyyti), please specify</rdfs:label>
+    <sv:sourceField>palveluhyo_4</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palveluhyo_4</sv:neo4jId>
+    <sv:responseOptions>1. not at all, 5. very helpful</sv:responseOptions>
+    <sv:codebookRow>182</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palveluhyo" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-palveluhyo_5">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Other services, please specify</rdfs:label>
+    <sv:sourceField>palveluhyo_5</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:palveluhyo_5</sv:neo4jId>
+    <sv:responseOptions>1. not at all, 5. very helpful</sv:responseOptions>
+    <sv:codebookRow>183</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Asupport" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-palveluhyo" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-Duration_in_seconds">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">duration in seconds</rdfs:label>
+    <sv:sourceField>Duration_in_seconds</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:Duration_in_seconds</sv:neo4jId>
+    <sv:responseOptions />
+    <sv:codebookRow>3</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Ametadata" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-administration" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-Duration_reliability">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Duration per item over 1 s</rdfs:label>
+    <sv:sourceField>Duration_reliability</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:Duration_reliability</sv:neo4jId>
+    <sv:responseOptions>1. Over 1 sec, 2. Less than 1 sec</sv:responseOptions>
+    <sv:codebookRow>4</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Ametadata" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-administration" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-seconds_per_item">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Seconds per item</rdfs:label>
+    <sv:sourceField>seconds_per_item</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:seconds_per_item</sv:neo4jId>
+    <sv:responseOptions />
+    <sv:codebookRow>5</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Ametadata" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-administration" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.gender">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Gender</rdfs:label>
+    <sv:sourceField>as.gender</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.gender</sv:neo4jId>
+    <sv:responseOptions>1 Female, 2 Male, 3. Other</sv:responseOptions>
+    <sv:codebookRow>6</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.age">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Age</rdfs:label>
+    <sv:sourceField>as.age</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.age</sv:neo4jId>
+    <sv:responseOptions>20 or younger
+21–25 years
+26–30 years
+31 or older</sv:responseOptions>
+    <sv:codebookRow>7</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.living">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Do you live alone?</rdfs:label>
+    <sv:sourceField>as.living</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.living</sv:neo4jId>
+    <sv:responseOptions>1. Yes, 2. No</sv:responseOptions>
+    <sv:codebookRow>8</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.moving">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Did you move to the city where you are studying during the 2020–2021 academic year?</rdfs:label>
+    <sv:sourceField>as.moving</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.moving</sv:neo4jId>
+    <sv:responseOptions>1. Yes, 2. No</sv:responseOptions>
+    <sv:codebookRow>9</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.field">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">What is your field of education?</rdfs:label>
+    <sv:sourceField>as.field</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.field</sv:neo4jId>
+    <sv:responseOptions>1. Education and humanities
+2. Social sciences and law
+3. Natural sciences
+4. Agriculture and forestry
+5. Health and welfare</sv:responseOptions>
+    <sv:codebookRow>10</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.start">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Which year are you in?</rdfs:label>
+    <sv:sourceField>as.start</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.start</sv:neo4jId>
+    <sv:responseOptions>1. 1 year, 2. 2 years, 3. 3 years, 4. 4 years, 5. 5 years, 6. more than 5 years</sv:responseOptions>
+    <sv:codebookRow>11</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.lahi">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">How willing are you to return to in-person teaching?</rdfs:label>
+    <sv:sourceField>as.lahi</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.lahi</sv:neo4jId>
+    <sv:responseOptions>1. Not at all, 10. Very</sv:responseOptions>
+    <sv:codebookRow>12</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.eta">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">What proportion of your studies is conducted remotely?</rdfs:label>
+    <sv:sourceField>as.eta</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.eta</sv:neo4jId>
+    <sv:responseOptions>0%, 20%, 40%, 60%, 80%, 100%</sv:responseOptions>
+    <sv:codebookRow>13</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.success">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">How well have your studies progressed so far?</rdfs:label>
+    <sv:sourceField>as.success</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.success</sv:neo4jId>
+    <sv:responseOptions>1. Extremely well, 5. Not well</sv:responseOptions>
+    <sv:codebookRow>14</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.grades.import">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">How important is it to you to receive good grades?</rdfs:label>
+    <sv:sourceField>as.grades.import</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.grades.import</sv:neo4jId>
+    <sv:responseOptions>1. Very important, 5. Not important</sv:responseOptions>
+    <sv:codebookRow>15</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.opiskyky">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">How would you rate your current ability to study?</rdfs:label>
+    <sv:sourceField>as.opiskyky</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.opiskyky</sv:neo4jId>
+    <sv:responseOptions>Please respond on a scale from 0 to 100, where 0 = I have been completely unable to study and 100 = my ability to study is better than ever.</sv:responseOptions>
+    <sv:codebookRow>16</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.kela">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Have you completed the number of credits required by Kela during the past year?</rdfs:label>
+    <sv:sourceField>as.kela</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.kela</sv:neo4jId>
+    <sv:responseOptions>1. Yes, 2. No</sv:responseOptions>
+    <sv:codebookRow>17</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.employ.curr">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Did you work during the COVID-19 pandemic?</rdfs:label>
+    <sv:sourceField>as.employ.curr</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.employ.curr</sv:neo4jId>
+    <sv:responseOptions>0. No, 1. Yes, at home, 2. Yes, at least partly outside the home</sv:responseOptions>
+    <sv:codebookRow>18</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-as.care">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">Do you have dependent children in your household?</rdfs:label>
+    <sv:sourceField>as.care</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:as.care</sv:neo4jId>
+    <sv:responseOptions>1. Yes, 2. No</sv:responseOptions>
+    <sv:codebookRow>19</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-background" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell/survey#variable-purku">
+    <rdf:type rdf:resource="https://example.org/studentwell/survey#SurveyVariable" />
+    <rdfs:label xml:lang="en">What do you think about the following statement? I think that my study programme has managed the initial return to in-person teaching well.</rdfs:label>
+    <sv:sourceField>purku</sv:sourceField>
+    <sv:neo4jId>helsinki-2022-spring:variable:purku</sv:neo4jId>
+    <sv:responseOptions>1. Strongly disagree, 7. Strongly agree</sv:responseOptions>
+    <sv:codebookRow>184</sv:codebookRow>
+    <sv:mappingBasis>Project grouping of codebook variables; not an official or validated scale</sv:mappingBasis>
+    <sv:inTrack rdf:resource="https://example.org/studentwell/survey#track-studentwell-track%3Acontext" />
+    <sv:sourceConstruct rdf:resource="https://example.org/studentwell/survey#construct-purku" />
+  </owl:NamedIndividual>
+</rdf:RDF>

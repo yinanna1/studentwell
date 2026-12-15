@@ -1,0 +1,305 @@
+{
+  "source_doi": "10.5281/zenodo.19492338",
+  "sheet": "Spring 2022",
+  "entries": [
+    {
+      "field": "burnout_1",
+      "codebook_row": 22,
+      "source_item": "1. I feel overwhelmed by my studies. E",
+      "label": "Study overload",
+      "route": "Mental health support",
+      "phrases": [
+        "swamped with school",
+        "drowning in schoolwork",
+        "my studies are too much",
+        "overloaded with schoolwork"
+      ]
+    },
+    {
+      "field": "burnout_2",
+      "codebook_row": 23,
+      "source_item": "2. I feel a lack of motivation in my studies and often think of giving up. C",
+      "label": "Low study motivation",
+      "route": "clarify",
+      "phrases": [
+        "losing motivation to study",
+        "lack of motivation in my studies",
+        "no motivation to study"
+      ]
+    },
+    {
+      "field": "burnout_3",
+      "codebook_row": 24,
+      "source_item": "3. I often have feelings of inadequacy in my studies. I",
+      "label": "Academic self-doubt",
+      "route": "clarify",
+      "phrases": [
+        "i feel inadequate in my studies",
+        "i feel like i am not good enough at school"
+      ]
+    },
+    {
+      "field": "burnout_4",
+      "codebook_row": 25,
+      "source_item": "4. I often sleep badly because of matters related to my studies. E",
+      "label": "Sleep disrupted by study concerns",
+      "route": "Mental health support",
+      "phrases": [
+        "schoolwork keeps me up at night",
+        "i sleep badly because of my studies",
+        "i can't sleep because of school stress"
+      ]
+    },
+    {
+      "field": "burnout_5",
+      "codebook_row": 26,
+      "source_item": "5. I feel that I am losing interest in my studies. C",
+      "label": "Loss of interest in studying",
+      "route": "clarify",
+      "phrases": [
+        "losing interest in my studies",
+        "lost interest in studying"
+      ]
+    },
+    {
+      "field": "burnout_6",
+      "codebook_row": 27,
+      "source_item": "6. I’m continually wondering whether my studies have any meaning. C",
+      "label": "Doubts about the meaning of studying",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "burnout_8",
+      "codebook_row": 29,
+      "source_item": "8. I brood over matters related to my studies a lot during my free time. E",
+      "label": "Persistent worry about studies",
+      "route": "Mental health support",
+      "phrases": [
+        "i can't stop thinking about schoolwork",
+        "i worry about school during my free time"
+      ]
+    },
+    {
+      "field": "burnout_10",
+      "codebook_row": 31,
+      "source_item": "10. The pressure of my studies causes me problems in my close relationships with others. E",
+      "label": "Academic pressure affecting relationships",
+      "route": "Mental health support",
+      "phrases": [
+        "school pressure is affecting my relationships",
+        "the pressure of my studies causes me problems in my close relationships"
+      ]
+    },
+    {
+      "field": "burnout_11",
+      "codebook_row": 32,
+      "source_item": "11. I'm always in a hurry and I do many things at the same time.",
+      "label": "Feeling rushed and multitasking",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "burnout_12",
+      "codebook_row": 33,
+      "source_item": "12. I feel guilty if I'm not working with something",
+      "label": "Guilt when not working",
+      "route": "Mental health support",
+      "phrases": [
+        "i feel guilty when i take a break from studying",
+        "i feel guilty when i'm not working on schoolwork"
+      ]
+    },
+    {
+      "field": "as.eci_1",
+      "codebook_row": 46,
+      "source_item": "1. I find it difficult to maintain my concentration for a long time.",
+      "label": "Difficulty sustaining attention",
+      "route": "clarify",
+      "phrases": [
+        "i can't focus for long",
+        "it is hard to stay focused"
+      ]
+    },
+    {
+      "field": "as.eci_4",
+      "codebook_row": 49,
+      "source_item": "4. I find it difficult to concentrate.",
+      "label": "Difficulty concentrating",
+      "route": "clarify",
+      "phrases": [
+        "i can't concentrate",
+        "i find it difficult to concentrate",
+        "trouble concentrating"
+      ]
+    },
+    {
+      "field": "as.eci_6",
+      "codebook_row": 51,
+      "source_item": "6. I feel unable to control my emotions.",
+      "label": "Difficulty managing emotions",
+      "route": "Mental health support",
+      "phrases": [
+        "i feel unable to control my emotions",
+        "i have trouble managing my emotions"
+      ]
+    },
+    {
+      "field": "as.eci_8",
+      "codebook_row": 53,
+      "source_item": "8. I feel upset or sad without knowing why.",
+      "label": "Sadness without a clear cause",
+      "route": "Mental health support",
+      "phrases": [
+        "i feel upset or sad without knowing why",
+        "i feel sad for no reason"
+      ]
+    },
+    {
+      "field": "as.sr_1",
+      "codebook_row": 82,
+      "source_item": "I feel a sense of belonging with my fellow students.",
+      "label": "Belonging with peers",
+      "route": "Social isolation",
+      "phrases": [
+        "i don't feel like i belong with my classmates",
+        "i don't feel like i fit in at university"
+      ]
+    },
+    {
+      "field": "as.sr_2",
+      "codebook_row": 83,
+      "source_item": "I feel that my fellow students support me.",
+      "label": "Support from fellow students",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "as.lone_1",
+      "codebook_row": 90,
+      "source_item": "How often do you feel that you have no friends?",
+      "label": "Lack of friendships",
+      "route": "Social isolation",
+      "phrases": [
+        "i have no friends",
+        "i have no friends at school"
+      ]
+    },
+    {
+      "field": "as.lone_2",
+      "codebook_row": 91,
+      "source_item": "How often do you feel left out?",
+      "label": "Feeling left out",
+      "route": "Social isolation",
+      "phrases": [
+        "i feel left out",
+        "i feel left out by my classmates"
+      ]
+    },
+    {
+      "field": "as.lone_6",
+      "codebook_row": 95,
+      "source_item": "I can find companionship when I want it.",
+      "label": "Access to companionship",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "as.lone_9",
+      "codebook_row": 98,
+      "source_item": "No one really knows me well.",
+      "label": "Feeling unknown by others",
+      "route": "Social isolation",
+      "phrases": [
+        "no one really knows me well",
+        "i feel like nobody knows me"
+      ]
+    },
+    {
+      "field": "as.lone_11",
+      "codebook_row": 100,
+      "source_item": "There are people I can talk to about my concerns.",
+      "label": "Someone to talk to",
+      "route": "Social isolation",
+      "phrases": [
+        "i have no one to talk to",
+        "i have nobody to talk to about my concerns"
+      ]
+    },
+    {
+      "field": "as.cq_1",
+      "codebook_row": 55,
+      "source_item": "1. to plan my day",
+      "label": "Difficulty planning the day",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "as.cq_4",
+      "codebook_row": 58,
+      "source_item": "4. that I do not have a workspace where I can work without any interruptions.",
+      "label": "Lack of a quiet study space",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "as.time_5",
+      "codebook_row": 107,
+      "source_item": "5. I achieve a good work-life balance.",
+      "label": "Work-life balance",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "as.procras_1",
+      "codebook_row": 114,
+      "source_item": "1. I postpone tasks until the last minute.",
+      "label": "Procrastination",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "as.financ_2",
+      "codebook_row": 140,
+      "source_item": "I have lost employment income because of the COVID-19 pandemic.",
+      "label": "Loss of employment income",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "resil_2",
+      "codebook_row": 159,
+      "source_item": "I have a hard time making it through stressful events.",
+      "label": "Difficulty coping with stressful events",
+      "route": "Mental health support",
+      "phrases": [
+        "i have a hard time making it through stressful events",
+        "i am struggling to cope with a stressful event"
+      ]
+    },
+    {
+      "field": "palvelu_1",
+      "codebook_row": 171,
+      "source_item": "Mental health services provided by the Finnish Student Health Service (FSHS)",
+      "label": "Reported use of mental health services",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "palvelu_3",
+      "codebook_row": 173,
+      "source_item": "Academic advising",
+      "label": "Reported use of academic advising",
+      "route": null,
+      "phrases": []
+    },
+    {
+      "field": "palvelu_6",
+      "codebook_row": 176,
+      "source_item": "I have not received the support I needed.",
+      "label": "Unmet support need",
+      "route": null,
+      "phrases": []
+    }
+  ]
+}

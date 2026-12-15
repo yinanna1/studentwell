@@ -1,0 +1,324 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns:owl="http://www.w3.org/2002/07/owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:sw="https://example.org/studentwell#">
+  <owl:Ontology rdf:about="https://example.org/studentwell">
+    <rdfs:label xml:lang="en">StudentWell KG ontology</rdfs:label>
+    <owl:versionInfo>0.1 design-stage starter</owl:versionInfo>
+    <rdfs:comment xml:lang="en">OWL schema and a project-defined SKOS vocabulary. No causal assertions or clinical recommendations. Example namespace must be replaced with a durable project namespace before publication. SKOS terms are reused without importing the complete SKOS ontology.</rdfs:comment>
+  </owl:Ontology>
+  <owl:Class rdf:about="http://www.w3.org/2004/02/skos/core#Concept" />
+  <owl:Class rdf:about="https://example.org/studentwell#ControlledConcept">
+    <rdfs:label xml:lang="en">ControlledConcept</rdfs:label>
+    <rdfs:comment xml:lang="en">A named concept in the project vocabulary.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/2004/02/skos/core#Concept" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#ConcernConcept">
+    <rdfs:label xml:lang="en">ConcernConcept</rdfs:label>
+    <rdfs:comment xml:lang="en">A concept representing a stated student concern.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/studentwell#ControlledConcept" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#MeasuredConstruct">
+    <rdfs:label xml:lang="en">MeasuredConstruct</rdfs:label>
+    <rdfs:comment xml:lang="en">A concept represented by documented survey items. Not a diagnosis.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/studentwell#ControlledConcept" />
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#SupportService">
+    <rdfs:label xml:lang="en">SupportService</rdfs:label>
+    <rdfs:comment xml:lang="en">A support offering, with institution-specific scope and eligibility.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#ProvidingUnit">
+    <rdfs:label xml:lang="en">ProvidingUnit</rdfs:label>
+    <rdfs:comment xml:lang="en">An organization or unit that provides a service.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#ServiceMapping">
+    <rdfs:label xml:lang="en">ServiceMapping</rdfs:label>
+    <rdfs:comment xml:lang="en">An evidence-bearing project assertion linking a concern concept and service.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#SourceDocument">
+    <rdfs:label xml:lang="en">SourceDocument</rdfs:label>
+    <rdfs:comment xml:lang="en">A document supporting a fact or mapping.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#SurveyDataset">
+    <rdfs:label xml:lang="en">SurveyDataset</rdfs:label>
+    <rdfs:comment xml:lang="en">A published collection of survey observations.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#SurveyWave">
+    <rdfs:label xml:lang="en">SurveyWave</rdfs:label>
+    <rdfs:comment xml:lang="en">One survey round. It need not track the same people as another wave.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#SurveyResponse">
+    <rdfs:label xml:lang="en">SurveyResponse</rdfs:label>
+    <rdfs:comment xml:lang="en">One anonymous response record in a survey wave, not a persistent student identity.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#SurveyItem">
+    <rdfs:label xml:lang="en">SurveyItem</rdfs:label>
+    <rdfs:comment xml:lang="en">A documented question or item in a particular survey wave.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#Answer">
+    <rdfs:label xml:lang="en">Answer</rdfs:label>
+    <rdfs:comment xml:lang="en">An observation linking a response record to a survey item, including missingness.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#ServiceCategory">
+    <rdfs:label xml:lang="en">ServiceCategory</rdfs:label>
+    <rdfs:comment xml:lang="en">A survey-defined service category, distinct from a specific directory service.</rdfs:comment>
+  </owl:Class>
+  <owl:Class rdf:about="https://example.org/studentwell#SourceBackedMapping">
+    <rdfs:label xml:lang="en">SourceBackedMapping</rdfs:label>
+    <rdfs:comment xml:lang="en">A service mapping supported by at least one source document.</rdfs:comment>
+    <rdfs:subClassOf rdf:resource="https://example.org/studentwell#ServiceMapping" />
+  </owl:Class>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#provides">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#ProvidingUnit" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#SupportService" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#mapsConcern">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#ServiceMapping" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#ConcernConcept" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#mapsService">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#ServiceMapping" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#SupportService" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#supportedBy">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#ServiceMapping" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#SourceDocument" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#documentedBy">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#SupportService" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#SourceDocument" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#hasWave">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#SurveyDataset" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#SurveyWave" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#hasResponse">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#SurveyWave" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#SurveyResponse" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#includesItem">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#SurveyWave" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#SurveyItem" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#measuresConstruct">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#SurveyItem" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#MeasuredConstruct" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#aboutCategory">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#SurveyItem" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#ServiceCategory" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#hasAnswer">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#SurveyResponse" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#Answer" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="https://example.org/studentwell#answersItem">
+    <rdfs:domain rdf:resource="https://example.org/studentwell#Answer" />
+    <rdfs:range rdf:resource="https://example.org/studentwell#SurveyItem" />
+  </owl:ObjectProperty>
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#prefLabel" />
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#altLabel" />
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#definition" />
+  <owl:AnnotationProperty rdf:about="http://www.w3.org/2004/02/skos/core#scopeNote" />
+  <owl:ObjectProperty rdf:about="http://www.w3.org/2004/02/skos/core#broader">
+    <rdfs:domain rdf:resource="http://www.w3.org/2004/02/skos/core#Concept" />
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept" />
+  </owl:ObjectProperty>
+  <owl:ObjectProperty rdf:about="http://www.w3.org/2004/02/skos/core#related">
+    <rdfs:domain rdf:resource="http://www.w3.org/2004/02/skos/core#Concept" />
+    <rdfs:range rdf:resource="http://www.w3.org/2004/02/skos/core#Concept" />
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty" />
+  </owl:ObjectProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/studentwell#sourceURL">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/studentwell#rationale">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/studentwell#eligibilityText">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/studentwell#reviewStatus">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/studentwell#rawValue">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/studentwell#numericValue">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/studentwell#isMissing">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean" />
+  </owl:DatatypeProperty>
+  <owl:DatatypeProperty rdf:about="https://example.org/studentwell#neo4jID">
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string" />
+  </owl:DatatypeProperty>
+  <owl:Class rdf:about="https://example.org/studentwell#SourceBackedMapping">
+    <owl:equivalentClass>
+      <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+          <rdf:Description rdf:about="https://example.org/studentwell#ServiceMapping" />
+          <owl:Restriction>
+            <owl:onProperty rdf:resource="https://example.org/studentwell#supportedBy" />
+            <owl:someValuesFrom rdf:resource="https://example.org/studentwell#SourceDocument" />
+          </owl:Restriction>
+        </owl:intersectionOf>
+      </owl:Class>
+    </owl:equivalentClass>
+  </owl:Class>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#AcademicDifficulty">
+    <rdf:type rdf:resource="https://example.org/studentwell#ConcernConcept" />
+    <rdfs:label xml:lang="en">Academic difficulty</rdfs:label>
+    <skos:prefLabel xml:lang="en">Academic difficulty</skos:prefLabel>
+    <skos:definition xml:lang="en">Difficulty with academic tasks or progress. A broad project concern, not a clinical condition.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+    <skos:altLabel xml:lang="en">Academic struggles</skos:altLabel>
+    <sw:neo4jID>academic-difficulty</sw:neo4jID>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#WritingDifficulty">
+    <rdf:type rdf:resource="https://example.org/studentwell#ConcernConcept" />
+    <rdfs:label xml:lang="en">Writing difficulty</rdfs:label>
+    <skos:prefLabel xml:lang="en">Writing difficulty</skos:prefLabel>
+    <skos:definition xml:lang="en">Difficulty completing or developing writing tasks.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+    <skos:altLabel xml:lang="en">Difficulty with writing assignments</skos:altLabel>
+    <skos:broader rdf:resource="https://example.org/studentwell#AcademicDifficulty" />
+    <sw:neo4jID>writing-difficulty</sw:neo4jID>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#SocialIsolation">
+    <rdf:type rdf:resource="https://example.org/studentwell#ConcernConcept" />
+    <rdfs:label xml:lang="en">Social isolation</rdfs:label>
+    <skos:prefLabel xml:lang="en">Social isolation</skos:prefLabel>
+    <skos:definition xml:lang="en">Limited social contact or interaction. Kept distinct from the subjective experience of loneliness.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+    <sw:neo4jID>social-isolation</sw:neo4jID>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#Loneliness">
+    <rdf:type rdf:resource="https://example.org/studentwell#ConcernConcept" />
+    <rdf:type rdf:resource="https://example.org/studentwell#MeasuredConstruct" />
+    <rdfs:label xml:lang="en">Loneliness</rdfs:label>
+    <skos:prefLabel xml:lang="en">Loneliness</skos:prefLabel>
+    <skos:definition xml:lang="en">The subjective experience of insufficient desired social connection.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+    <skos:altLabel xml:lang="en">Feeling lonely</skos:altLabel>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#SocialRelatedness">
+    <rdf:type rdf:resource="https://example.org/studentwell#MeasuredConstruct" />
+    <rdfs:label xml:lang="en">Social relatedness</rdfs:label>
+    <skos:prefLabel xml:lang="en">Social relatedness</skos:prefLabel>
+    <skos:definition xml:lang="en">A sense of belonging and connection as represented by the survey item group.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#BurnoutAndWorkaholism">
+    <rdf:type rdf:resource="https://example.org/studentwell#MeasuredConstruct" />
+    <rdfs:label xml:lang="en">School burnout and workaholism</rdfs:label>
+    <skos:prefLabel xml:lang="en">School burnout and workaholism</skos:prefLabel>
+    <skos:definition xml:lang="en">The survey codebook item-group label. It does not mean every item forms one validated total score.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#SupportUseAndNeeds">
+    <rdf:type rdf:resource="https://example.org/studentwell#MeasuredConstruct" />
+    <rdfs:label xml:lang="en">Service use and support needs</rdfs:label>
+    <skos:prefLabel xml:lang="en">Service use and support needs</skos:prefLabel>
+    <skos:definition xml:lang="en">The survey group includes service-use, unmet-support, and non-use questions.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#PerceivedHelpfulness">
+    <rdf:type rdf:resource="https://example.org/studentwell#MeasuredConstruct" />
+    <rdfs:label xml:lang="en">Perceived service helpfulness</rdfs:label>
+    <skos:prefLabel xml:lang="en">Perceived service helpfulness</skos:prefLabel>
+    <skos:definition xml:lang="en">Respondents’ subjective helpfulness ratings. This is not a causal effectiveness measure.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#MentalHealthSupport">
+    <rdf:type rdf:resource="https://example.org/studentwell#ConcernConcept" />
+    <rdfs:label xml:lang="en">Mental health support</rdfs:label>
+    <skos:prefLabel xml:lang="en">Mental health support</skos:prefLabel>
+    <skos:definition xml:lang="en">A request to find campus resources for stress, emotional wellbeing, or mental health concerns.</skos:definition>
+    <skos:scopeNote xml:lang="en">Project working definition. Review against source instruments and instructor feedback before finalizing.</skos:scopeNote>
+    <skos:altLabel xml:lang="en">mental health</skos:altLabel>
+    <skos:altLabel xml:lang="en">mental-health</skos:altLabel>
+    <skos:altLabel xml:lang="en">counseling</skos:altLabel>
+    <skos:altLabel xml:lang="en">counselling</skos:altLabel>
+    <skos:altLabel xml:lang="en">counselor</skos:altLabel>
+    <skos:altLabel xml:lang="en">counsellor</skos:altLabel>
+    <skos:altLabel xml:lang="en">therapy</skos:altLabel>
+    <skos:altLabel xml:lang="en">therapist</skos:altLabel>
+    <skos:altLabel xml:lang="en">stress</skos:altLabel>
+    <skos:altLabel xml:lang="en">stressed</skos:altLabel>
+    <skos:altLabel xml:lang="en">stressful</skos:altLabel>
+    <skos:altLabel xml:lang="en">anxiety</skos:altLabel>
+    <skos:altLabel xml:lang="en">anxious</skos:altLabel>
+    <skos:altLabel xml:lang="en">depression</skos:altLabel>
+    <skos:altLabel xml:lang="en">depressed</skos:altLabel>
+    <skos:altLabel xml:lang="en">burnout</skos:altLabel>
+    <skos:altLabel xml:lang="en">burn out</skos:altLabel>
+    <skos:altLabel xml:lang="en">burned out</skos:altLabel>
+    <skos:altLabel xml:lang="en">burnt out</skos:altLabel>
+    <skos:altLabel xml:lang="en">overwhelmed</skos:altLabel>
+    <skos:altLabel xml:lang="en">overwhelming</skos:altLabel>
+    <skos:altLabel xml:lang="en">panic attack</skos:altLabel>
+    <skos:altLabel xml:lang="en">panic attacks</skos:altLabel>
+    <skos:altLabel xml:lang="en">emotional support</skos:altLabel>
+    <skos:altLabel xml:lang="en">emotional distress</skos:altLabel>
+    <skos:altLabel xml:lang="en">low mood</skos:altLabel>
+    <skos:altLabel xml:lang="en">feeling down</skos:altLabel>
+    <skos:altLabel xml:lang="en">cannot cope</skos:altLabel>
+    <skos:altLabel xml:lang="en">can't cope</skos:altLabel>
+    <skos:altLabel xml:lang="en">feeling depressed</skos:altLabel>
+    <skos:altLabel xml:lang="en">feel sad</skos:altLabel>
+    <skos:altLabel xml:lang="en">feeling sad</skos:altLabel>
+    <skos:altLabel xml:lang="en">feel really sad</skos:altLabel>
+    <skos:altLabel xml:lang="en">feel hopeless</skos:altLabel>
+    <skos:altLabel xml:lang="en">feeling hopeless</skos:altLabel>
+    <skos:altLabel xml:lang="en">feel down</skos:altLabel>
+    <skos:altLabel xml:lang="en">feeling low</skos:altLabel>
+    <skos:altLabel xml:lang="en">feel empty</skos:altLabel>
+    <skos:altLabel xml:lang="en">feeling empty</skos:altLabel>
+    <skos:altLabel xml:lang="en">nothing feels enjoyable</skos:altLabel>
+    <skos:altLabel xml:lang="en">lost interest in everything</skos:altLabel>
+    <skos:altLabel xml:lang="en">unmotivated</skos:altLabel>
+    <skos:altLabel xml:lang="en">no motivation</skos:altLabel>
+    <skos:altLabel xml:lang="en">constant worry</skos:altLabel>
+    <skos:altLabel xml:lang="en">can't stop worrying</skos:altLabel>
+    <skos:altLabel xml:lang="en">can't switch off</skos:altLabel>
+    <skos:altLabel xml:lang="en">depress</skos:altLabel>
+    <sw:neo4jID>mental-health-support</sw:neo4jID>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#Loneliness">
+    <skos:related rdf:resource="https://example.org/studentwell#SocialIsolation" />
+    <owl:differentFrom rdf:resource="https://example.org/studentwell#SocialIsolation" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#WritingSource">
+    <rdf:type rdf:resource="https://example.org/studentwell#SourceDocument" />
+    <rdfs:label xml:lang="en">Writing Center source</rdfs:label>
+    <sw:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://cssh.northeastern.edu/writingcenter/</sw:sourceURL>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#WritingSupport">
+    <rdf:type rdf:resource="https://example.org/studentwell#SupportService" />
+    <rdfs:label xml:lang="en">Writing support</rdfs:label>
+    <sw:documentedBy rdf:resource="https://example.org/studentwell#WritingSource" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#WritingSupportMapping">
+    <rdf:type rdf:resource="https://example.org/studentwell#ServiceMapping" />
+    <sw:mapsConcern rdf:resource="https://example.org/studentwell#WritingDifficulty" />
+    <sw:mapsService rdf:resource="https://example.org/studentwell#WritingSupport" />
+    <sw:supportedBy rdf:resource="https://example.org/studentwell#WritingSource" />
+    <sw:rationale>The source describes writing support. Inclusion does not establish effectiveness.</sw:rationale>
+    <sw:reviewStatus>prototype_reviewed</sw:reviewStatus>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#CampusMentalHealthSource">
+    <rdf:type rdf:resource="https://example.org/studentwell#SourceDocument" />
+    <rdfs:label xml:lang="en">University Health and Counseling Services mental health resources</rdfs:label>
+    <sw:sourceURL rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://uhcs.northeastern.edu/findnortheastern/</sw:sourceURL>
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#CampusMentalHealthResources">
+    <rdf:type rdf:resource="https://example.org/studentwell#SupportService" />
+    <rdfs:label xml:lang="en">Campus mental health resources</rdfs:label>
+    <sw:documentedBy rdf:resource="https://example.org/studentwell#CampusMentalHealthSource" />
+  </owl:NamedIndividual>
+  <owl:NamedIndividual rdf:about="https://example.org/studentwell#MentalHealthSupportMapping">
+    <rdf:type rdf:resource="https://example.org/studentwell#ServiceMapping" />
+    <sw:mapsConcern rdf:resource="https://example.org/studentwell#MentalHealthSupport" />
+    <sw:mapsService rdf:resource="https://example.org/studentwell#CampusMentalHealthResources" />
+    <sw:supportedBy rdf:resource="https://example.org/studentwell#CampusMentalHealthSource" />
+  </owl:NamedIndividual>
+</rdf:RDF>

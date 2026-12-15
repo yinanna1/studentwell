@@ -1,0 +1,13 @@
+@prefix sw: <https://example.org/studentwell#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+sw:ServiceMappingShape a sh:NodeShape ;
+    sh:targetClass sw:ServiceMapping ;
+    sh:property [ sh:path sw:mapsConcern ; sh:minCount 1 ; sh:maxCount 1 ; sh:class sw:ConcernConcept ] ;
+    sh:property [ sh:path sw:mapsService ; sh:minCount 1 ; sh:maxCount 1 ; sh:class sw:SupportService ] ;
+    sh:property [ sh:path sw:supportedBy ; sh:minCount 1 ; sh:class sw:SourceDocument ] .
+
+sw:SourceDocumentShape a sh:NodeShape ;
+    sh:targetClass sw:SourceDocument ;
+    sh:property [ sh:path sw:sourceURL ; sh:minCount 1 ; sh:datatype xsd:anyURI ] .
